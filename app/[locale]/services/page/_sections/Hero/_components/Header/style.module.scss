@@ -21,7 +21,7 @@
 }
 
 .subtitle {
-    @apply text-zinc-400;
+    @apply text-zinc-400 text-lg;
 }
 
 @media (max-width: 995px) {
@@ -44,7 +44,7 @@
     }
 
     .subtitle {
-        @apply text-sm;
+        @apply text-base;
     }
 }
 
@@ -58,7 +58,7 @@
     }
 
     .subtitle {
-        @apply text-xs;
+        @apply text-sm;
     }
 }
 
@@ -68,6 +68,6 @@
     }
 
     .subtitle {
-        @apply text-[0.625rem];
+        @apply text-xs;
     }
 }

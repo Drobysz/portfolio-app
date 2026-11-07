@@ -24,7 +24,9 @@ export const Header = ({className}: HeaderType)=> {
     const t = useTranslations("Layout");
     const { isVisible } = useContext(AppContext);
     const width = useWindowWidth() as number;
-    const canShowPagination = (!isVisible && width >= 900) || (isVisible && width >= 1120);
+    const canShowPagination = 
+        (!isVisible && width >= 900) || 
+        (isVisible && width >= 1120);
 
     return (
         <HeaderWrapper 
