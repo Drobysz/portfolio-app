@@ -18,6 +18,7 @@ export const Events = ()=> {
 						title={t(`${index}.title`)}
 						description={t(`${index}.description`)}
 						img={timeBlock.img}
+						imageAlt={t(`${index}.imageAlt`)}
 					/>
 				</div>
 			))}

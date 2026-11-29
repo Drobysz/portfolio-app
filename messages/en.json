@@ -57,29 +57,34 @@
         "0": {
           "date": "2020",
           "title": "Olympiad",
-          "description": "In 2019, I joined a programming club where I solved algorithmic problems of different levels, first in PascalABC and then in C++. I also took part in several olympiads on behalf of the public school that organized the club. The last time, I reached the regional stage, but I did not have enough points to qualify for the final republican stage. After that, I stopped attending the club."
+          "description": "In 2019, I joined a programming club where I solved algorithmic problems of different levels, first in PascalABC and then in C++. I also took part in several olympiads on behalf of the public school that organized the club. The last time, I reached the regional stage, but I did not have enough points to qualify for the final republican stage. After that, I stopped attending the club.",
+          "imageAlt": "Alexander Drobysz's programming olympiad results on the Distance Learning Belarus platform"
         },
         "1": {
           "date": "May 2024",
           "title": "E-commerce, Telegram bots, freelance, self-education",
-          "description": "In the summer of 2024, I started learning Python development. I studied basic syntax, PHP, Composer, lambda functions, decorators, iterators, OOP, list comprehensions, generator expressions, Flask and Django. To run a small commercial business, I also immersed myself in Telegram bot development. I began building Telegram bots for clients and for personal projects. My dropshipping bot on Telegram is @Planoise_test_bot."
+          "description": "In the summer of 2024, I started learning Python development. I studied basic syntax, PHP, Composer, lambda functions, decorators, iterators, OOP, list comprehensions, generator expressions, Flask and Django. To run a small commercial business, I also immersed myself in Telegram bot development. I began building Telegram bots for clients and for personal projects. My dropshipping bot on Telegram is @Planoise_test_bot.",
+          "imageAlt": "“Brocante de Planoise” e-commerce Telegram bot developed by Alexander Drobysz"
         },
         "2": {
           "date": "2024-present",
           "title": "Joining IUT de Marne-la-Vallee",
-          "description": "In 2024, I joined MMI. This program combines several disciplines: marketing, graphics, design and programming. In programming, we studied web layout basics with HTML and CSS, the fundamentals of JavaScript and PHP, and how to work with the MySQL database management system."
+          "description": "In 2024, I joined MMI. This program combines several disciplines: marketing, graphics, design and programming. In programming, we studied web layout basics with HTML and CSS, the fundamentals of JavaScript and PHP, and how to work with the MySQL database management system.",
+          "imageAlt": "Student dashboard of the BUT MMI programme at IUT de Marne-la-Vallée"
         },
         "3": {
           "date": "2025-present",
           "title": "Self-education",
-          "description": "Since February 2025, I have continued studying independently in several areas: front-end, back-end and DevOps. For front-end, I studied React, Next.js, Tailwind, Sass, Framer Motion and Three.js. To build APIs, I learned OOP in PHP, the Laravel framework and Redis. For deployment, I studied containerization with Docker, discovered Nginx for port forwarding, and started working with Amazon S3 buckets for remote media and audio storage. Since the beginning of this self-education period at the end of February 2025, I have created two projects with Next.js."
+          "description": "Since February 2025, I have continued studying independently in several areas: front-end, back-end and DevOps. For front-end, I studied React, Next.js, Tailwind, Sass, Framer Motion and Three.js. To build APIs, I learned OOP in PHP, the Laravel framework and Redis. For deployment, I studied containerization with Docker, discovered Nginx for port forwarding, and started working with Amazon S3 buckets for remote media and audio storage. Since the beginning of this self-education period at the end of February 2025, I have created two projects with Next.js.",
+          "imageAlt": "Ewenli website, a beat licence store built during self-education"
         }
       }
     },
     "links": {
-      "serviceAlt": "Service image",
       "enjoy": "Enjoy the site",
-      "linkedin": "My LinkedIn"
+      "linkedin": "My LinkedIn",
+      "githubAlt": "Alexander Drobysz's GitHub profile with his web project repositories",
+      "linkedinAlt": "LinkedIn profile of Alexander Drobysz, founder of Drobysz Web"
     }
   },
   "Resume": {
@@ -231,7 +236,7 @@
     "quote": "More than websites. Digital experiences built to showcase, sell, automate and grow — with thoughtful design, smooth interactions and technology that works behind the scenes.",
     "mascot": {
       "description": "Our family tree of Polish nobility has included many talented individuals in fields ranging from the military and politics to business and agriculture. Now, the Drobysz Dynasty is entering the digital realm of web development.",
-      "imageAlt": "Drobysz Web developer mascot"
+      "imageAlt": "Drobysz Web mascot, a 3D and animated website agency"
     },
     "contact": {
       "title": "If you're interested",
@@ -244,5 +249,18 @@
     "ogSubtitle": "3D, animated and interactive websites for SMBs",
     "orgDescription": "Creative web agency based in Besançon (Doubs, Bourgogne-Franche-Comté, France) building custom websites with 3D, parallax and interactive animations — showcase sites, e-commerce, booking, marketplaces and web platforms — for small and medium businesses in France and Switzerland.",
     "catalogName": "Website development"
+  },
+  "Alt": {
+    "logo": "Drobysz Web logo",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "social": "Drobysz Web on {network}",
+    "folders": {
+      "showcase": "Animated showcase website built for DP Carrelage, a professional tiler",
+      "ecommerce": "Pointet marketplace for small fashion brands, built by Drobysz Web",
+      "platform": "DF Club online learning platform, built by Drobysz Web",
+      "reservation": "Booking website for the “Au calme de la campagne” guest rooms in Étalans, near Valdahon"
+    },
+    "projectImage": "Preview of the {title} project"
   }
 }

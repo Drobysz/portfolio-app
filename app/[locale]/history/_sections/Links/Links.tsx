@@ -21,7 +21,7 @@ export const Links = ()=>{
                     height={300}
                     sizes="(max-width: 785px) 0px, (max-width: 1080px) 600px, 600px"
                     style={{ height: "auto" }}
-                    alt={t("serviceAlt")}
+                    alt={t("githubAlt")}
                 />
             </WobbleContainer>
             <WobbleContainer 
@@ -44,7 +44,7 @@ export const Links = ()=>{
                     height={300}
                     sizes="(max-width: 430px) 0px, (max-width: 1080px) 600px, 600px"
                     style={{ height: "auto" }}
-                    alt={t("serviceAlt")}
+                    alt={t("linkedinAlt")}
                 />
             </WobbleContainer>
         </section>

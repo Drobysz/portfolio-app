@@ -17,6 +17,7 @@ import { useTranslations } from "next-intl";
 
 export const SwipingFolders = ()=> {
     const t = useTranslations("Services.categories");
+    const tAlt = useTranslations("Alt.folders");
     const icons: Record<string, LucideIcon> = {
         "showcase": ImagesIcon,
         "ecommerce": ShoppingBagIcon,
@@ -115,7 +116,7 @@ export const SwipingFolders = ()=> {
                             loading="eager"
                             width={500}
                             height={360}
-                            alt={label}
+                            alt={tAlt(card.id)}
                         />
                     </motion.div>
                 )

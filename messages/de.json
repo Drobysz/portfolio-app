@@ -57,29 +57,34 @@
         "0": {
           "date": "2020",
           "title": "Olympiade",
-          "description": "2019 trat ich einem Programmierclub bei, in dem ich algorithmische Aufgaben verschiedener Schwierigkeitsgrade loste, zuerst mit PascalABC und spater mit C++. Ich nahm auch an mehreren Olympiaden im Namen der offentlichen Schule teil, die den Club organisierte. Beim letzten Mal erreichte ich die regionale Runde, hatte aber nicht genug Punkte fur die abschliessende republikanische Runde. Danach besuchte ich den Club nicht mehr."
+          "description": "2019 trat ich einem Programmierclub bei, in dem ich algorithmische Aufgaben verschiedener Schwierigkeitsgrade loste, zuerst mit PascalABC und spater mit C++. Ich nahm auch an mehreren Olympiaden im Namen der offentlichen Schule teil, die den Club organisierte. Beim letzten Mal erreichte ich die regionale Runde, hatte aber nicht genug Punkte fur die abschliessende republikanische Runde. Danach besuchte ich den Club nicht mehr.",
+          "imageAlt": "Ergebnisse von Alexander Drobysz bei Programmierolympiaden auf der Plattform Distance Learning Belarus"
         },
         "1": {
           "date": "Mai 2024",
           "title": "E-Commerce, Telegram-Bots, Freelance, Selbststudium",
-          "description": "Im Sommer 2024 begann ich, Python-Entwicklung zu lernen. Ich befasste mich mit Grundsyntax, PHP, Composer, Lambda-Funktionen, Dekoratoren, Iteratoren, OOP, List Comprehensions, Generator Expressions, Flask und Django. Um ein kleines kommerzielles Geschaft zu betreiben, vertiefte ich mich ausserdem in die Entwicklung von Telegram-Bots. Ich begann, Telegram-Bots fur Kunden und fur eigene Projekte zu schreiben. Mein Dropshipping-Bot auf Telegram ist @Planoise_test_bot."
+          "description": "Im Sommer 2024 begann ich, Python-Entwicklung zu lernen. Ich befasste mich mit Grundsyntax, PHP, Composer, Lambda-Funktionen, Dekoratoren, Iteratoren, OOP, List Comprehensions, Generator Expressions, Flask und Django. Um ein kleines kommerzielles Geschaft zu betreiben, vertiefte ich mich ausserdem in die Entwicklung von Telegram-Bots. Ich begann, Telegram-Bots fur Kunden und fur eigene Projekte zu schreiben. Mein Dropshipping-Bot auf Telegram ist @Planoise_test_bot.",
+          "imageAlt": "E-Commerce-Telegram-Bot „Brocante de Planoise“, entwickelt von Alexander Drobysz"
         },
         "2": {
           "date": "2024-heute",
           "title": "Eintritt in das IUT de Marne-la-Vallee",
-          "description": "2024 begann ich MMI. Dieses Programm verbindet mehrere Disziplinen: Marketing, Grafik, Design und Programmierung. In der Programmierung lernten wir die Grundlagen des Weblayouts mit HTML und CSS, die Grundlagen von JavaScript und PHP sowie die Arbeit mit dem Datenbankmanagementsystem MySQL."
+          "description": "2024 begann ich MMI. Dieses Programm verbindet mehrere Disziplinen: Marketing, Grafik, Design und Programmierung. In der Programmierung lernten wir die Grundlagen des Weblayouts mit HTML und CSS, die Grundlagen von JavaScript und PHP sowie die Arbeit mit dem Datenbankmanagementsystem MySQL.",
+          "imageAlt": "Studierendenportal des Studiengangs BUT MMI am IUT de Marne-la-Vallée"
         },
         "3": {
           "date": "2025-heute",
           "title": "Selbststudium",
-          "description": "Seit Februar 2025 bilde ich mich selbststandig in mehreren Bereichen weiter: Front-end, Back-end und DevOps. Fur das Front-end habe ich React, Next.js, Tailwind, Sass, Framer Motion und Three.js gelernt. Fur den Aufbau von APIs lernte ich OOP in PHP, das Laravel-Framework und Redis. Fur das Deployment beschaftigte ich mich mit Containerisierung durch Docker, entdeckte Nginx fur Portweiterleitung und begann, Amazon-S3-Buckets fur entfernte Medien- und Audiodateien zu nutzen. Seit Beginn dieser Selbstlernphase Ende Februar 2025 habe ich zwei Projekte mit Next.js erstellt."
+          "description": "Seit Februar 2025 bilde ich mich selbststandig in mehreren Bereichen weiter: Front-end, Back-end und DevOps. Fur das Front-end habe ich React, Next.js, Tailwind, Sass, Framer Motion und Three.js gelernt. Fur den Aufbau von APIs lernte ich OOP in PHP, das Laravel-Framework und Redis. Fur das Deployment beschaftigte ich mich mit Containerisierung durch Docker, entdeckte Nginx fur Portweiterleitung und begann, Amazon-S3-Buckets fur entfernte Medien- und Audiodateien zu nutzen. Seit Beginn dieser Selbstlernphase Ende Februar 2025 habe ich zwei Projekte mit Next.js erstellt.",
+          "imageAlt": "Website Ewenli, ein im Selbststudium entwickelter Shop für Beat-Lizenzen"
         }
       }
     },
     "links": {
-      "serviceAlt": "Service-Bild",
       "enjoy": "Viel Spass auf der Website",
-      "linkedin": "Mein LinkedIn"
+      "linkedin": "Mein LinkedIn",
+      "githubAlt": "GitHub-Profil von Alexander Drobysz mit seinen Webprojekt-Repositories",
+      "linkedinAlt": "LinkedIn-Profil von Alexander Drobysz, Gründer von Drobysz Web"
     }
   },
   "Resume": {
@@ -231,7 +236,7 @@
     "quote": "Mehr als Websites. Digitale Erlebnisse, die präsentieren, verkaufen, automatisieren und Wachstum fördern — mit durchdachtem Design, flüssigen Interaktionen und Technologie, die im Hintergrund zuverlässig arbeitet.",
     "mascot": {
       "description": "Unser Stammbaum des polnischen Adels umfasst viele talentierte Persönlichkeiten aus Bereichen wie Militär, Politik, Wirtschaft und Landwirtschaft. Nun betritt die Dynastie Drobysz die digitale Welt der Webentwicklung.",
-      "imageAlt": "Webentwickler-Maskottchen von Drobysz Web"
+      "imageAlt": "Maskottchen von Drobysz Web, Agentur für 3D- und animierte Websites"
     },
     "contact": {
       "title": "Wenn du Interesse hast",
@@ -244,5 +249,18 @@
     "ogSubtitle": "3D-, animierte und interaktive Websites für KMU",
     "orgDescription": "Kreative Webagentur in Besançon (Doubs, Bourgogne-Franche-Comté, Frankreich): individuelle Websites mit 3D-, Parallax- und interaktiven Animationen – Präsentationsseiten, Onlineshops, Buchungssysteme, Marktplätze und Webplattformen – für KMU in Frankreich und der Schweiz.",
     "catalogName": "Website-Entwicklung"
+  },
+  "Alt": {
+    "logo": "Logo von Drobysz Web",
+    "menuOpen": "Menü öffnen",
+    "menuClose": "Menü schließen",
+    "social": "Drobysz Web auf {network}",
+    "folders": {
+      "showcase": "Animierte Präsentationswebsite für DP Carrelage, einen professionellen Fliesenleger",
+      "ecommerce": "Marktplatz Pointet für kleine Modemarken, entwickelt von Drobysz Web",
+      "platform": "Online-Lernplattform DF Club, entwickelt von Drobysz Web",
+      "reservation": "Buchungswebsite der Gästezimmer „Au calme de la campagne“ in Étalans bei Valdahon"
+    },
+    "projectImage": "Vorschau des Projekts {title}"
   }
 }

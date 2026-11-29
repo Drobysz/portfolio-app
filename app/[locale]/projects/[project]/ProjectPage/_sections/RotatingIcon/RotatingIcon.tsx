@@ -5,9 +5,11 @@ import { RotatingIconProps } from "./RotatingIcon.interface";
 import { motion, useScroll, useTransform, useMotionValue, useMotionValueEvent } from "framer-motion";
 import cn from "classnames";
 import styles from "./RotatingIcon.module.scss";
+import { useTranslations } from "next-intl";
 
 export const RotatingIcon = ({ img, title }: RotatingIconProps)=> {
     const ref = useRef<HTMLElement>(null);
+    const tAlt = useTranslations("Alt");
     const iconRef = useRef<HTMLDivElement>(null);
     const headingRef = useRef<HTMLHeadingElement>(null);
     const { scrollYProgress } = useScroll({target: ref});
@@ -111,6 +113,8 @@ export const RotatingIcon = ({ img, title }: RotatingIconProps)=> {
                     className={cn(styles.icon_content, {
                         ['scale-3d scale-105 perspective-distant']: isHovered && isTransmissionX
                     })}
+                    role="img"
+                    aria-label={tAlt("projectImage", { title })}
                     style={{
                         backgroundImage: `url(${img})`,
                         backgroundSize: "cover",

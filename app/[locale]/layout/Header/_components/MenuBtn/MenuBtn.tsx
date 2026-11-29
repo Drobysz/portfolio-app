@@ -5,10 +5,12 @@ import Image from "next/image";
 import { useContext, useEffect } from "react";
 import { AppContext } from "@/app/[locale]/context/app.context";
 import cn from "classnames";
+import { useTranslations } from "next-intl";
 
 export const MenuBtn = ({className}: {className: string})=> {
     const isDesktop = useWindowWidth(770) as boolean;
     const { isMenuOpened, setMenuOpened } = useContext(AppContext);
+    const t = useTranslations("Alt");
 
     useEffect(()=> {
         if (isDesktop)
@@ -22,7 +24,7 @@ export const MenuBtn = ({className}: {className: string})=> {
                     src="/menu.svg"
                     width={35}
                     height={35}
-                    alt="menu icon"
+                    alt={t("menuOpen")}
 
                     onClick={()=> setMenuOpened(true)}
                 />
@@ -32,7 +34,7 @@ export const MenuBtn = ({className}: {className: string})=> {
                     src="/cross.svg"
                     width={35}
                     height={35}
-                    alt="menu icon"
+                    alt={t("menuClose")}
 
                     onClick={()=> setMenuOpened(false)}
                 />

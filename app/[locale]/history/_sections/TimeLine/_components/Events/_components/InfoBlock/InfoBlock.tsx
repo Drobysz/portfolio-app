@@ -5,7 +5,8 @@ export const InfoBlock = (
 {
     title,
     description, 
-    img
+    img,
+    imageAlt
 }: InfoBlockProps)=> {
     return (
         <div className="flex flex-col gap-10">
@@ -13,7 +14,7 @@ export const InfoBlock = (
                 title={title}
                 description={description}
             />
-            <EventImage img={img}/>
+            <EventImage img={img} alt={imageAlt}/>
         </div> 
     );
 };

@@ -1,6 +1,7 @@
 import { doppelganger } from "@/fonts/fonts";
 import Image from "next/image";
 import cn from "classnames";
+import { useTranslations } from "next-intl";
 
 export const Logo = ({
     className, 
@@ -11,6 +12,8 @@ export const Logo = ({
     titleClassName?: string,
     isVisible: boolean
 })=> {
+    const t = useTranslations("Alt");
+
     return (
         <div className={cn(
             "h-full flex gap-3 items-center", 
@@ -21,7 +24,7 @@ export const Logo = ({
                 src="/logo.png"
                 height={40}
                 width={35}
-                alt="logo"
+                alt={t("logo")}
             />
             {isVisible &&
                 <p className={cn(
