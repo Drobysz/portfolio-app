@@ -16,10 +16,14 @@ export const ProjectPage = ({ slug }: { slug: string })=> {
     } = useContext(ProjectsContext);
 
     if (!projects) {
-        return notFound();  
+        return notFound();
     };
 
     const project = projects.find(p => p.slug === slug);
+
+    if (!project) {
+        notFound();
+    }
 
     return (
         <>
