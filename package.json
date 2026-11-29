@@ -9,19 +9,14 @@
     "lint": "next lint",
     "export": "next export"
   },
-  "overrides": {
-    "postcss": "8.5.23",
-    "sharp": "0.35.3"
-  },
   "dependencies": {
     "@lottiefiles/dotlottie-react": "^0.19.16",
-    "antd": "^5.26.3",
     "clsx": "^2.1.1",
     "locomotive-scroll": "^5.0.1",
     "lucide": "^1.41.0",
-    "next": "^16.2.6",
-    "react": "^19.2.3",
-    "react-dom": "^19.2.3"
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@emotion/react": "^11.14.0",
@@ -38,7 +33,7 @@
     "baseline-browser-mapping": "^2.9.11",
     "classnames": "^2.5.1",
     "eslint": "^9",
-    "eslint-config-next": "^16.1.1",
+    "eslint-config-next": "^16.4.6",
     "framer-motion": "^12.19.1",
     "i18next": "^26.3.0",
     "i18next-browser-languagedetector": "^8.2.1",
