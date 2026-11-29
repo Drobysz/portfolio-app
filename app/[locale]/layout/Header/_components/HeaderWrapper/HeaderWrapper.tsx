@@ -27,7 +27,8 @@ export const HeaderWrapper = ({
     });
 
     return (
-        <motion.header 
+        <motion.header
+            initial={false}
             className={cn(
                 s.body,
                 !canShowPagination && isVisible && "gap-2",
