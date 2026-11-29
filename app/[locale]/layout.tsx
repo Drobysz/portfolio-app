@@ -52,6 +52,9 @@ export async function generateMetadata({
     twitter: {
       card: "summary_large_image",
     },
+    verification: {
+      google: "YPsgssNgzOwk63pQZpw3N40fT1VS6kRiQMjpJ8fL8JE"
+    }
   };
 }
 
