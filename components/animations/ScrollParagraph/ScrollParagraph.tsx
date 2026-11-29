@@ -43,7 +43,9 @@ const Word = ({
     range: [start: number, end: number], 
     scrollYProgress: MotionValue<number> 
 }) => {
-    const color = useTransform(scrollYProgress, range, ["#171717", "#d4d4d4"]);
+    // Words not revealed yet start at #636363: 3.3:1 on the #0a0a0a
+    // background, the WCAG AA minimum for large text (3:1).
+    const color = useTransform(scrollYProgress, range, ["#636363", "#d4d4d4"]);
 
     return (
         <motion.span
