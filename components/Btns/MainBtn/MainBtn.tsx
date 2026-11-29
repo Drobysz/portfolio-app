@@ -39,7 +39,7 @@ export const MainBtn = ({
         "minus": Minus
     }
     const widthBufferSizeGrid = {
-        "lg": ["fr", "en", "it"].includes(locale) ? 55 : 65,
+        "lg": 40,
         "md": 24,
         "sm": 20,
     };
@@ -69,9 +69,9 @@ export const MainBtn = ({
             onMouseLeave={()=> setHover(false)}
             className={cn(
                 className,
-                "backdrop-blur-3xl w-fit shrink-0", 
+                "w-fit shrink-0",
                 "overflow-hidden relative", 
-                "inline-flex items-center",
+                "inline-flex",
                 "transition-transform duration-150", 
                 "active:scale-95", {
                     ["font-medium text-xl px-4.5 py-2 rounded-2xl"]: size === "lg",
