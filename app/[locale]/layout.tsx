@@ -12,11 +12,47 @@ import { AppContextProvider } from "./context/app.context";
 import "./globals.css";
 import { hasLocale } from "next-intl";
 import { NextIntlClientProvider } from "next-intl";
+import { getTranslations } from "next-intl/server";
 import { notFound } from "next/navigation";
+import type { Metadata } from "next";
 import { routing } from "@/i18n/routing";
+import { BRAND, FOUNDER, OG_LOCALES, SITE_URL } from "@/helpers/seo";
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({locale}));
+}
+
+export async function generateMetadata({
+  params
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "Metadata.home" });
+
+  return {
+    metadataBase: new URL(SITE_URL),
+    title: {
+      default: `${t("title")} | ${BRAND}`,
+      template: `%s | ${BRAND}`,
+    },
+    description: t("description"),
+    applicationName: BRAND,
+    authors: [{ name: FOUNDER }],
+    creator: FOUNDER,
+    publisher: BRAND,
+    openGraph: {
+      type: "website",
+      siteName: BRAND,
+      locale: OG_LOCALES[locale],
+      alternateLocale: routing.locales
+        .filter((l) => l !== locale)
+        .map((l) => OG_LOCALES[l]),
+    },
+    twitter: {
+      card: "summary_large_image",
+    },
+  };
 }
 
 export default async function RootLayout({

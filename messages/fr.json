@@ -1,16 +1,24 @@
 {
   "Metadata": {
     "home": {
-      "title": "Parcours",
-      "description": "Ici, vous pouvez consulter le parcours qu'Alexander a accompli"
+      "title": "Agence web 3D à Besançon · Sites animés",
+      "description": "Sites internet sur mesure avec animations 3D, parallax et interactions : vitrine, e-commerce, réservation, marketplace. Agence web à Besançon (Doubs), page d'essai offerte."
+    },
+    "history": {
+      "title": "Parcours du fondateur",
+      "description": "Le parcours d'Alexander Drobysz, fondateur de Drobysz Web : des olympiades de programmation à la création de sites web 3D et animés."
+    },
+    "projects": {
+      "title": "Réalisations : sites 3D, e-commerce, réservation",
+      "description": "Projets réalisés par Drobysz Web : sites vitrines animés, marketplaces, plateformes web et sites de réservation pour des PME en France et en Europe."
+    },
+    "project": {
+      "title": "{title} – réalisation",
+      "description": "{title} : projet réalisé par Drobysz Web, agence de création de sites web 3D et animés à Besançon."
     },
     "resume": {
       "title": "CV",
       "description": "Ici, vous pouvez consulter le CV d'Alexander"
-    },
-    "services": {
-      "title": "Services de développement web",
-      "description": "Découvrez des sites vitrines, boutiques en ligne, plateformes web et systèmes de réservation sur mesure, conçus et développés par Alexander Drobysz."
     }
   },
   "Layout": {
@@ -24,7 +32,7 @@
   },
   "Home": {
     "hero": {
-      "title": "Site d'Alexander Drobysz",
+      "title": "Parcours d'Alexander Drobysz",
       "subtitle": "Je peux travailler avec",
       "skills": {
         "0": "Next.js",
@@ -229,5 +237,12 @@
       "title": "Si vous êtes intéressé",
       "cta": "Parlons-en"
     }
+  },
+  "Seo": {
+    "siteName": "Drobysz Web",
+    "tagline": "Agence web 3D à Besançon",
+    "ogSubtitle": "Sites web 3D, animés et interactifs pour PME",
+    "orgDescription": "Agence web créative basée à Besançon (Doubs, Bourgogne-Franche-Comté) : création de sites internet sur mesure avec animations 3D, parallax et interactions — site vitrine, e-commerce, réservation, marketplace et plateforme web — pour les PME de France et de Suisse.",
+    "catalogName": "Création de sites internet"
   }
 }

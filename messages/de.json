@@ -1,16 +1,24 @@
 {
   "Metadata": {
     "home": {
-      "title": "Werdegang",
-      "description": "Hier kannst du den bisherigen Weg von Alexander ansehen"
+      "title": "3D-Webagentur in Besançon · Animierte Websites",
+      "description": "Individuelle Websites mit 3D-, Parallax- und interaktiven Animationen: Präsentationsseiten, Onlineshops, Buchungssysteme und Marktplätze. Webagentur in Besançon (Frankreich) – kostenlose Testseite."
+    },
+    "history": {
+      "title": "Werdegang des Gründers",
+      "description": "Der Werdegang von Alexander Drobysz, Gründer von Drobysz Web: von Programmierolympiaden bis zur Entwicklung von 3D- und animierten Websites."
+    },
+    "projects": {
+      "title": "Referenzen: 3D-Websites, Onlineshops, Buchung",
+      "description": "Projekte von Drobysz Web: animierte Präsentationsseiten, Marktplätze, Webplattformen und Buchungswebsites für kleine und mittlere Unternehmen in Frankreich und Europa."
+    },
+    "project": {
+      "title": "{title} – Referenz",
+      "description": "{title}: ein Projekt von Drobysz Web, Agentur für 3D- und animierte Websites in Besançon, Frankreich."
     },
     "resume": {
       "title": "Lebenslauf",
       "description": "Hier kannst du Alexanders Lebenslauf kennenlernen"
-    },
-    "services": {
-      "title": "Webentwicklungsleistungen",
-      "description": "Entdecke maßgeschneiderte Präsentationswebsites, Onlineshops, Webplattformen und Buchungssysteme, gestaltet und entwickelt von Alexander Drobysz."
     }
   },
   "Layout": {
@@ -24,7 +32,7 @@
   },
   "Home": {
     "hero": {
-      "title": "Website von Alexander Drobysz",
+      "title": "Werdegang von Alexander Drobysz",
       "subtitle": "Ich arbeite mit",
       "skills": {
         "0": "Next.js",
@@ -229,5 +237,12 @@
       "title": "Wenn du Interesse hast",
       "cta": "Lass uns sprechen"
     }
+  },
+  "Seo": {
+    "siteName": "Drobysz Web",
+    "tagline": "3D-Webagentur in Besançon",
+    "ogSubtitle": "3D-, animierte und interaktive Websites für KMU",
+    "orgDescription": "Kreative Webagentur in Besançon (Doubs, Bourgogne-Franche-Comté, Frankreich): individuelle Websites mit 3D-, Parallax- und interaktiven Animationen – Präsentationsseiten, Onlineshops, Buchungssysteme, Marktplätze und Webplattformen – für KMU in Frankreich und der Schweiz.",
+    "catalogName": "Website-Entwicklung"
   }
 }

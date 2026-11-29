@@ -5,8 +5,14 @@ import { routing } from "@/i18n/routing";
 import cn from "classnames";
 import "./[locale]/globals.css";
 import Link from "next/link";
+import type { Metadata } from "next";
 
 const locale = routing.defaultLocale;
+
+export const metadata: Metadata = {
+    title: "404 – Page introuvable | Drobysz Web",
+    robots: { index: false },
+};
 
 export default async function GlobalNotFound() {
     return (

@@ -1,16 +1,24 @@
 {
   "Metadata": {
     "home": {
-      "title": "History",
-      "description": "Here you can review the completed journey that Alexander has taken"
+      "title": "3D & Animated Website Agency in Besançon",
+      "description": "Custom websites with 3D, parallax and interactive animations: showcase sites, e-commerce, booking and marketplaces. Web agency based in Besançon, France — free trial page."
+    },
+    "history": {
+      "title": "The Founder's Journey",
+      "description": "The journey of Alexander Drobysz, founder of Drobysz Web: from programming olympiads to building 3D and animated websites."
+    },
+    "projects": {
+      "title": "Work: 3D, E-commerce and Booking Websites",
+      "description": "Projects by Drobysz Web: animated showcase sites, marketplaces, web platforms and booking websites for small and medium businesses in France and Europe."
+    },
+    "project": {
+      "title": "{title} – case study",
+      "description": "{title}: a project by Drobysz Web, a 3D and animated website agency based in Besançon, France."
     },
     "resume": {
       "title": "Resume",
       "description": "Here you can get familiar with Alexander's resume"
-    },
-    "services": {
-      "title": "Web Development Services",
-      "description": "Explore custom showcase sites, online stores, web platforms and booking systems designed and developed by Alexander Drobysz."
     }
   },
   "Layout": {
@@ -24,7 +32,7 @@
   },
   "Home": {
     "hero": {
-      "title": "Site of Alexander Drobysz",
+      "title": "Alexander Drobysz's journey",
       "subtitle": "I can work with",
       "skills": {
         "0": "Next.js",
@@ -229,5 +237,12 @@
       "title": "If you're interested",
       "cta": "Let's talk"
     }
+  },
+  "Seo": {
+    "siteName": "Drobysz Web",
+    "tagline": "3D web agency in Besançon",
+    "ogSubtitle": "3D, animated and interactive websites for SMBs",
+    "orgDescription": "Creative web agency based in Besançon (Doubs, Bourgogne-Franche-Comté, France) building custom websites with 3D, parallax and interactive animations — showcase sites, e-commerce, booking, marketplaces and web platforms — for small and medium businesses in France and Switzerland.",
+    "catalogName": "Website development"
   }
 }
