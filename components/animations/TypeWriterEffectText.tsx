@@ -53,7 +53,7 @@ export const TypeWriterEffectText = ({ children }: TypewriterType) => {
     );
   };
   return (
-    <div
+    <h1
       className="z-20 text-base sm:text-xl md:text-3xl lg:text-5xl font-bold text-center"
     >
       {renderWords()}
@@ -71,6 +71,6 @@ export const TypeWriterEffectText = ({ children }: TypewriterType) => {
         }}
         className="inline-block rounded-sm w-[4px] h-4 md:h-6 lg:h-10 bg-blue-500"
       />
-    </div>
+    </h1>
   );
 };
