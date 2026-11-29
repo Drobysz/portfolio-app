@@ -39,13 +39,13 @@ export const ProjectsContextProvider = ({children}: {children: ReactNode})=> {
     useEffect(()=> {
         if (!projects) return;
 
-        const projectInterval = setInterval(()=> {
+        const projectInterval = setTimeout(()=> {
             setIndex( i=> (i + 1) % projects.length );
 
         }, interval);
 
         return ()=> clearInterval(projectInterval);
-    }, [projects.length]);
+    }, [projects.length, currentIndex]);
 
     useEffect(()=> {
         if (!projectsError) return;
