@@ -204,8 +204,8 @@
   },
   "Services": {
     "hero": {
-      "title": "Je propose une large gamme",
-      "subtitle": "de services pour vous aider à atteindre vos objectifs."
+      "title": "Transformez votre site",
+      "subtitle": "grâce à la 3D, au parallax, à l'interactivité et à bien d'autres animations"
     },
     "categories": {
       "showcase": "Site vitrine",
@@ -233,9 +233,9 @@
       "withoutCommission": "sans commission",
       "from": "à partir de"
     },
-    "quote": "Bien plus que des sites web. Des expériences numériques conçues pour présenter, vendre, automatiser et grandir — avec un design soigné, des interactions fluides et une technologie efficace en coulisses.",
+    "quote": "Je crée des sites modernes aux animations complexes (3D, parallax, interactivité…) grâce auxquelles votre produit ou service n'est plus simplement décrit par du texte et des images : il est visualisé et devient presque palpable.",
     "mascot": {
-      "description": "Notre arbre généalogique, issu de la noblesse polonaise, compte de nombreuses personnalités talentueuses dans des domaines allant de l'armée et de la politique aux affaires et à l'agriculture. Aujourd'hui, la dynastie Drobysz entre dans l'univers numérique du développement web.",
+      "description": "Mon point fort, c'est aussi la flexibilité : je m'adapte à vous. Vous doutez du résultat ? Je peux réaliser une page d'essai gratuitement. Vous souhaitez payer en plusieurs fois ? Le paiement échelonné (Klarna) est possible. Votre budget est limité ? Je peux ne facturer qu'un tiers du prix en échange d'une commission.",
       "imageAlt": "Mascotte de Drobysz Web, agence de sites web 3D et animés"
     },
     "contact": {

@@ -8,10 +8,10 @@ export const Header = ()=> {
         <header className={s.header_wrapper}>
             <div className={s.header_container}>
                 <h1 className={s.title}>
-                    Transformez votre site
+                    {t("title")}
                 </h1>
                 <p className={s.subtitle}>
-                    grâce à 3D, parallax, interactive et bien d'autres animations
+                    {t("subtitle")}
                 </p>
             </div>
         </header>

@@ -204,8 +204,8 @@
   },
   "Services": {
     "hero": {
-      "title": "I offer a wide range",
-      "subtitle": "of services to help you achieve your goals."
+      "title": "Transform your website",
+      "subtitle": "with 3D, parallax, interactivity and many other animations"
     },
     "categories": {
       "showcase": "Showcase",
@@ -233,9 +233,9 @@
       "withoutCommission": "commission-free",
       "from": "from"
     },
-    "quote": "More than websites. Digital experiences built to showcase, sell, automate and grow — with thoughtful design, smooth interactions and technology that works behind the scenes.",
+    "quote": "I build modern websites with complex animations (3D, parallax, interactivity…) so your product or service is no longer just described with text and pictures — it is visualised and becomes almost tangible.",
     "mascot": {
-      "description": "Our family tree of Polish nobility has included many talented individuals in fields ranging from the military and politics to business and agriculture. Now, the Drobysz Dynasty is entering the digital realm of web development.",
+      "description": "Flexibility is another of my strengths: I adapt to you. Not sure about the result? I can build a trial page for free. Want to split the payment? Instalments (Klarna) are available. Tight budget? I can charge just a third of the price in exchange for a commission.",
       "imageAlt": "Drobysz Web mascot, a 3D and animated website agency"
     },
     "contact": {
