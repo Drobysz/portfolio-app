@@ -51,9 +51,15 @@ export const MainBtn = ({
     const BtnIcon = icons[icon];
 
     useEffect(()=>{
-        if (!ref.current) return;
-        setSignWidth(ref.current.offsetWidth);
+        const el = ref.current;
+        if (!el) return;
 
+        // Re-measure when the label resizes, e.g. when a button hidden
+        // with display: none at mount becomes visible.
+        const observer = new ResizeObserver(()=> setSignWidth(el.offsetWidth));
+        observer.observe(el);
+
+        return ()=> observer.disconnect();
     }, [])
 
     return (

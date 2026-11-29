@@ -10,14 +10,12 @@ import { useRef } from "react";
 import { Link, useRouter } from "@/i18n/navigation";
 import cn from "classnames";
 import { press2p } from "@/fonts/fonts";
-import { useWindowWidth } from "@/hooks";
 import { useTranslations } from "next-intl";
 
 export const Contact = ()=> {
     const router = useRouter();
     const t = useTranslations("Services.contact");
     const containerRef = useRef<HTMLDivElement | null>(null);
-    const isBtnDesktop = useWindowWidth(540) as boolean;
     const { scrollYProgress } = useScroll({
         target: containerRef,
         offset: ["start end", "end end"]
@@ -70,11 +68,23 @@ export const Contact = ()=> {
                         href="https://linktr.ee/alexdrobysz"
                         target="_blank"
                     >
+                        {/* Both sizes are rendered and swapped in CSS,
+                            so the server HTML matches the screen. */}
                         <MainBtn
                             withArrow
                             icon="link"
-                            size={isBtnDesktop ? "lg" : "md"}
+                            size="lg"
                             color="white"
+                            className="max-[540px]:hidden"
+                        >
+                            {t("cta")}
+                        </MainBtn>
+                        <MainBtn
+                            withArrow
+                            icon="link"
+                            size="md"
+                            color="white"
+                            className="min-[541px]:hidden"
                         >
                             {t("cta")}
                         </MainBtn>

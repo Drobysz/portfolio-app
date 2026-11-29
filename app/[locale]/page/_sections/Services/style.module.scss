@@ -2,6 +2,13 @@
 
 .services_container {
     @apply relative;
+    min-height: calc(var(--cards) * 100vh + 5vh);
+}
+
+@media (min-width: 621px) {
+    .services_container {
+        min-height: calc(var(--cards) * 100vh + 35vh);
+    }
 }
 
 .card_container {

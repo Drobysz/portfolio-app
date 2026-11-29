@@ -13,7 +13,7 @@ import { DotLottieReact } from '@lottiefiles/dotlottie-react';
 
 import cn from "classnames";
 
-export const LevitatingImg: FC<LevitatingImgProps> = ({ src, width, height, alt=""}) => {
+export const LevitatingImg: FC<LevitatingImgProps> = ({ src, width, height, alt="", className }) => {
     const MotionImage = motion.create(NextImage);
     const pos = useMotionValue(-5);
 
@@ -44,7 +44,7 @@ export const LevitatingImg: FC<LevitatingImgProps> = ({ src, width, height, alt=
                 width={Number(width)}
                 height={Number(height)} 
                 alt={alt}
-                className="z-10"
+                className={cn("z-10", className)}
                 style={{y: pos}}
             />
             <DotLottieReact
