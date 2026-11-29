@@ -4,10 +4,12 @@ import { CursorPosition } from "./NavBarProps.interface";
 import { DetailedHTMLProps, HTMLAttributes, useState } from "react";
 import cn from "classnames";
 import { TabList, Cursor } from "./_components";
+import { useTranslations } from "next-intl";
 
 type NavbarType = DetailedHTMLProps<HTMLAttributes<HTMLElement>, HTMLElement>;
 
 export const Navbar = ({className}: NavbarType)=>{
+    const t = useTranslations("Alt");
 
     // Position when tab is being hovered
     const [position, setPosition] = useState<CursorPosition>({
@@ -23,6 +25,7 @@ export const Navbar = ({className}: NavbarType)=>{
 
     return (
         <nav 
+            aria-label={t("mainNav")}
             className={cn(
                 "h-full relative flex",
                 "gap-4 items-center",

@@ -254,6 +254,8 @@
     "logo": "Drobysz Web logo",
     "menuOpen": "Open menu",
     "menuClose": "Close menu",
+    "mainNav": "Main navigation",
+    "socialNav": "Social networks",
     "social": "Drobysz Web on {network}",
     "folders": {
       "showcase": "Animated showcase website built for DP Carrelage, a professional tiler",
