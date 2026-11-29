@@ -3,7 +3,6 @@
 import { createContext, useCallback, useEffect, useRef } from 'react';
 import LocomotiveScroll from 'locomotive-scroll';
 import 'locomotive-scroll/dist/locomotive-scroll.css';
-import { useWindowWidth } from '@/hooks';
 import {
     ScrollToOptions,
     SmoothScrollContextValue,
@@ -24,7 +23,6 @@ export function SmoothScrollContextProvider({
     children: React.ReactNode
 }) {
     const scrollRef = useRef<LocomotiveScroll | null>(null);
-    const isDesktop = useWindowWidth(850) as boolean;
     const pathname = usePathname();
 
     const scrollTo = useCallback((
@@ -57,29 +55,45 @@ export function SmoothScrollContextProvider({
         }
     }, []);
 
+    // Smooth scroll on desktop only. matchMedia fires only when the
+    // breakpoint is crossed, so the provider (and every context consumer)
+    // no longer re-renders on each pixel of a resize.
     useEffect(() => {
-        if (!isDesktop) {
+        const query = window.matchMedia("(min-width: 851px)");
+
+        const destroy = () => {
             scrollRef.current?.destroy();
             scrollRef.current = null;
-            return;
-        }
+        };
 
-        scrollRef.current = new LocomotiveScroll({
-            lenisOptions: {
-                duration: 1.6,
-                lerp: 0.07,
-                wheelMultiplier: 0.9,
-                touchMultiplier: 1,
-                smoothWheel: true,
-                syncTouch: true,
+        const sync = () => {
+            if (!query.matches) {
+                destroy();
+                return;
             }
-        })
+
+            if (scrollRef.current) return;
+
+            scrollRef.current = new LocomotiveScroll({
+                lenisOptions: {
+                    duration: 1.6,
+                    lerp: 0.07,
+                    wheelMultiplier: 0.9,
+                    touchMultiplier: 1,
+                    smoothWheel: true,
+                    syncTouch: true,
+                }
+            });
+        };
+
+        sync();
+        query.addEventListener("change", sync);
 
         return () => {
-            scrollRef.current?.destroy();
-            scrollRef.current = null;
-        }
-    }, [isDesktop, scrollToTop]);
+            query.removeEventListener("change", sync);
+            destroy();
+        };
+    }, []);
 
     useEffect(()=> {
         scrollToTop(); // Scroll to top when switching to desktop view
