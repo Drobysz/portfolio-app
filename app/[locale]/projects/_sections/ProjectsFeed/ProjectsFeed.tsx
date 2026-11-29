@@ -22,7 +22,6 @@ export const ProjectsFeed = ()=> {
     } = useContext(ProjectsContext);
 
     const { setMouseText } = useContext(AppContext);
-    const prevIndexRef = useRef(currentIndex);
 
     const [position, setPosition] = useState<CursorProps>({
         left: 0,
@@ -42,22 +41,25 @@ export const ProjectsFeed = ()=> {
 
         if (!container || !el) return;
 
+        const maxLeft = container.scrollWidth - container.clientWidth;
+
         const left = 
-            container.scrollLeft + 
-            el.offsetLeft - 
-            container.offsetLeft - 
-            (container.clientWidth / 2) + 
-            (el.clientWidth / 2);
+            el.offsetLeft +              // левая сторона карточки 
+            (el.offsetWidth / 2) -       // центр карточки по горизонтали
+            (container.clientWidth / 2); // центр ленты
 
         container.scrollTo({
-            left,
+            left: Math.min(Math.max(0, left), maxLeft),
             behavior: "smooth",
         });
     }
 
     useEffect(() => {
-        scrollToCard(currentIndex);
+        if (projects && (currentIndex < 0 || 
+            currentIndex >= projects.length)
+        ) return;
 
+        scrollToCard(currentIndex);
 	}, [currentIndex]);
 
     const mouseGuideText = "Press left and right arrow keys to swipe cards";
