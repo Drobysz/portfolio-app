@@ -21,43 +21,32 @@ export const Switchers = ({
         projects
     } = useContext(ProjectsContext);
 
-    if (!projects) return null;
+    const projectNb = projects?.length ?? 0;
 
-    const projectNb = projects.length;
-
-    const nextLeftIndex = currentIndex - 1;
-    const nextRightIndex = currentIndex + 1;
-
-    const isLeftActive = nextLeftIndex >= 0;
-    const isRightActive = nextRightIndex < projectNb;
+    const isLeftActive = (currentIndex - 1) >= 0;
+    const isRightActive = (currentIndex + 1) < projectNb;
 
     const handleLeftClick = ()=> {
-        if (isLeftActive) {
-            setIndex(Math.max(0, nextLeftIndex));
-        }
+        setIndex(prev => Math.max(0, prev - 1));
     };
 
     const handleRightClick = ()=> {
-        if (isRightActive) {
-            setIndex(Math.min(projectNb - 1, nextRightIndex));
-        }
+        setIndex(prev => Math.min(projectNb - 1, prev + 1));
     };
 
     useEffect(()=> {
+        if (projectNb === 0) return;
+
         const handleKeyDown = (e: KeyboardEvent)=> {
             switch (e.key) {
 				case "ArrowLeft":
-                    if (isLeftActive) {
-                        setIndex(Math.max(0, nextLeftIndex));
-                    }
+                    setIndex(prev => Math.max(0, prev - 1));
 					break;
 
-				case "ArrowRight":
-					if (isRightActive) {
-                        setIndex(Math.min(projectNb - 1, nextRightIndex));
-                    }
+                case "ArrowRight":
+                    setIndex(prev => Math.min(projectNb - 1, prev + 1));
 					break;
-			
+
 				default:
 					break;
             }
@@ -66,13 +55,16 @@ export const Switchers = ({
         document.addEventListener('keydown', handleKeyDown);
 
         return ()=> document.removeEventListener('keydown', handleKeyDown);
-    }, [currentIndex]);
+    }, [projectNb, setIndex]);
 
     useEffect(() => {
         return () => {
             document.documentElement.classList.remove("is-switcher-hovered");
         };
     }, []);
+
+    // Early return only after all hooks, so the hook order is the same on every render.
+    if (projectNb < 1) return null;
 
     const handleSwitcherPointerEnter = () => {
         document.documentElement.classList.add("is-switcher-hovered");
