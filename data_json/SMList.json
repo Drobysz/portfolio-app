@@ -1,8 +1,8 @@
 [
     {
-        "title": "LinkedIn",
+        "title": "Linkedin",
         "img": "/smbar_icons/linkedin.svg",
-        "link": "www.linkedin.com/in/alexander-drobyshevski-9656b2330"
+        "link": "https://www.linkedin.com/in/alexander-drobyshevski-9656b2330"
     },
 
     {
@@ -14,7 +14,7 @@
     {
         "title": "Instagram",
         "img": "/smbar_icons/instagram.svg",
-        "link": "https://www.instagram.com/belmigrant/"
+        "link": "https://www.instagram.com/belmigrant"
     },
 
     {
@@ -26,6 +26,6 @@
     {
         "title": "Discord",
         "img": "/smbar_icons/discord.svg",
-        "link": "https://discord.com/channels/@drobysz"
+        "link": "https://discord.com/users/drobysz"
     }
 ]

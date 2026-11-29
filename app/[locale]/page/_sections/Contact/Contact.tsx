@@ -7,7 +7,7 @@ import s from "./style.module.scss";
 import { MainBtn } from "@/components";
 import { useScroll, useTransform, motion } from "framer-motion";
 import { useRef } from "react";
-import { useRouter } from "@/i18n/navigation";
+import { Link, useRouter } from "@/i18n/navigation";
 import cn from "classnames";
 import { press2p } from "@/fonts/fonts";
 import { useWindowWidth } from "@/hooks";
@@ -66,15 +66,19 @@ export const Contact = ()=> {
                     )}>
                         {t("title")}
                     </h2>
-                    <MainBtn
-                        withArrow
-                        icon="link"
-                        size={isBtnDesktop ? "lg" : "md"}
-                        color="white"
-                        onClick={()=> router.push("https://linktr.ee/alexdrobysz")}
+                    <Link
+                        href="https://linktr.ee/alexdrobysz"
+                        target="_blank"
                     >
-                        {t("cta")}
-                    </MainBtn>
+                        <MainBtn
+                            withArrow
+                            icon="link"
+                            size={isBtnDesktop ? "lg" : "md"}
+                            color="white"
+                        >
+                            {t("cta")}
+                        </MainBtn>
+                    </Link>
                 </div>
             </motion.div>
         </section>
