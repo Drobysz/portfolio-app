@@ -1,6 +1,9 @@
-import { DetailedHTMLProps, HTMLAttributes } from "react";
+import { AnchorHTMLAttributes, DetailedHTMLProps } from "react";
 
-export interface DonwloadBtnProps extends DetailedHTMLProps<HTMLAttributes<HTMLButtonElement>, HTMLButtonElement>{
+export interface DonwloadBtnProps extends Omit<
+    DetailedHTMLProps<AnchorHTMLAttributes<HTMLAnchorElement>, HTMLAnchorElement>,
+    "href" | "download"
+>{
     duration?: number;
     clockwise?: boolean;
     href: string;

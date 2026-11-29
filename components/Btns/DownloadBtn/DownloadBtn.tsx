@@ -1,8 +1,6 @@
 "use client";
 import React, { useState, useEffect } from "react";
 
-import Link from "next/link";
-
 import { motion } from "framer-motion";
 import cn from "classnames";
 import s from "./style.module.scss";
@@ -48,23 +46,21 @@ export const DownloadBtn = ({
       return () => clearInterval(interval);
     }
   }, [hovered]);
+  // A plain <a> rather than next/link: a file is not a route, and Link's
+  // prefetch requests it as one (404). One focusable element, so the whole
+  // pill downloads and screen readers get its text as the name.
   return (
-    <button
+    <a
+      {...props}
+      href={href}
+      download={downloadFileName}
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
-      className={s.body}
-      {...props}
+      className={cn(s.body, className)}
     >
-      <div
-        className={cn(
-         s.children_body,
-          className
-        )}
-      >
-          <Link href={href} download={downloadFileName}>
-            {children}
-          </Link>
-      </div>
+      <span className={s.children_body}>
+        {children}
+      </span>
       <motion.div
         className={s.moving_gradient}
         initial={{ background: movingMap[direction] }}
@@ -76,6 +72,6 @@ export const DownloadBtn = ({
         transition={{ ease: "linear", duration: duration }}
       />
       <div className={s.mask} />
-    </button>
+    </a>
   );
 }
