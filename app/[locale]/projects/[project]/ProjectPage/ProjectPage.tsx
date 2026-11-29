@@ -15,13 +15,11 @@ export const ProjectPage = ({ slug }: { slug: string })=> {
         projects
     } = useContext(ProjectsContext);
 
-    if (!projects) {
-        return notFound();
-    };
+    const project = projects?.find(p => p.slug === slug);
 
-    const project = projects.find(p => p.slug === slug);
-
-    if (!project) {
+    // The server page already answers 404 for unknown slugs; this only covers
+    // a project removed between the server render and the client fetch.
+    if (!areProjectsLoading && !projectsError && projects?.length && !project) {
         notFound();
     }
 
