@@ -102,14 +102,14 @@ export const SwipingFolders = ()=> {
                         }}
                         variants={variants}
                     >
-                        <h3 className={s.tag}>
+                        <p className={s.tag}>
                             <Icon 
                                 className="w-4 h-4"
                             />
                             <span>
                                 {label}
                             </span>
-                        </h3>
+                        </p>
                         <Image
                             src={card.img_cover} 
                             className="object-cover h-full"
