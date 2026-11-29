@@ -426,7 +426,6 @@ export const ASCIIBackground = ({
     });
 
     if (!gl) {
-      console.warn("ASCIIBackground: WebGL2 is unavailable.");
       return;
     }
 
@@ -540,8 +539,7 @@ export const ASCIIBackground = ({
 
         gl.bindVertexArray(null);
         gl.bindTexture(gl.TEXTURE_2D, null);
-      } catch (error) {
-        console.error("ASCIIBackground: rendering failed.", error);
+      } catch {
         stop();
         return;
       }
@@ -573,8 +571,8 @@ export const ASCIIBackground = ({
         resources = createResources(gl);
         resizePending = true;
         start();
-      } catch (error) {
-        console.error("ASCIIBackground: WebGL restoration failed.", error);
+      } catch {
+        // WebGL failed: the decorative background stays empty.
       }
     };
 
@@ -594,8 +592,8 @@ export const ASCIIBackground = ({
       canvas.addEventListener("webglcontextlost", handleContextLost);
       canvas.addEventListener("webglcontextrestored", handleContextRestored);
       start();
-    } catch (error) {
-      console.error("ASCIIBackground: WebGL initialization failed.", error);
+    } catch {
+      // WebGL failed: the decorative background stays empty.
     }
 
     return () => {

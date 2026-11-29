@@ -236,7 +236,6 @@ export const PixelizedVideoBackground = ({
     });
 
     if (!gl) {
-      console.warn("VideoShaderBackground: WebGL2 is unavailable.");
       return;
     }
 
@@ -417,12 +416,8 @@ export const PixelizedVideoBackground = ({
           gl.UNSIGNED_BYTE,
           video,
         );
-      } catch (error) {
+      } catch {
         textureUploadFailed = true;
-        console.error(
-          "VideoShaderBackground: the video could not be uploaded. Remote videos must allow cross-origin texture access.",
-          error,
-        );
       }
     };
 
@@ -456,8 +451,7 @@ export const PixelizedVideoBackground = ({
         gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
         gl.bindVertexArray(null);
         gl.bindTexture(gl.TEXTURE_2D, null);
-      } catch (error) {
-        console.error("VideoShaderBackground: rendering failed.", error);
+      } catch {
         stop();
         return;
       }
@@ -576,11 +570,8 @@ export const PixelizedVideoBackground = ({
         resizePending = true;
         textureUploadFailed = false;
         syncPlayback();
-      } catch (error) {
-        console.error(
-          "VideoShaderBackground: WebGL restoration failed.",
-          error,
-        );
+      } catch {
+        // WebGL failed: the decorative background stays empty.
       }
     };
 
@@ -602,11 +593,8 @@ export const PixelizedVideoBackground = ({
       syncPlaybackRef.current = syncPlayback;
       resetTextureRef.current = resetTexture;
       syncPlayback();
-    } catch (error) {
-      console.error(
-        "VideoShaderBackground: WebGL initialization failed.",
-        error,
-      );
+    } catch {
+      // WebGL failed: the decorative background stays empty.
     }
 
     return () => {

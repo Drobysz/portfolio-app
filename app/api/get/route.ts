@@ -37,8 +37,7 @@ export async function GET(request: Request) {
 
     try {
         res = await fetchReserves(endpoint);
-    } catch (error) {
-        console.error(error)
+    } catch {
         return failedToFetch() 
     }
 
