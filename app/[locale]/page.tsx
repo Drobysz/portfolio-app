@@ -1,27 +1,25 @@
-import { Links, Timeline, Hero } from "./_sections/index";
+import { PageView } from './page/PageView'
 import { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 
 export async function generateMetadata({
-  params
+    params
 }: {
-  params: Promise<{ locale: string }>;
+    params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
-  const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "Metadata.home" });
+    const { locale } = await params;
+    const t = await getTranslations({ locale, namespace: "Metadata.services" });
 
-  return {
-    title: t("title"),
-    description: t("description"),
-  };
+    return {
+        title: t("title"),
+        description: t("description"),
+    };
 }
 
-export default function Home() {
-  return (
-    <>
-      <Hero />
-      <Timeline />
-      <Links />
-    </>
-  );
+export default function ServicesPage() {
+    return (
+        <>
+            <PageView />
+        </>
+    )
 }
