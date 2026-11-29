@@ -2,11 +2,10 @@ import type { Metadata } from "next";
 import { routing } from "@/i18n/routing";
 
 /**
- * Public URL of the production site, without a trailing slash.
- * Set NEXT_PUBLIC_SITE_URL in the production environment (e.g. https://drobysz.fr).
+ * Public URL of the site, without a trailing slash.
+ * Set NEXT_PUBLIC_APP_URL in the production environment (e.g. https://drobysz.fr).
  */
 export const SITE_URL = (
-    process.env.NEXT_PUBLIC_SITE_URL ??
     process.env.NEXT_PUBLIC_APP_URL ??
     "http://localhost:3000"
 ).replace(/\/$/, "");
