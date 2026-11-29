@@ -114,6 +114,8 @@ export const SwipingFolders = ()=> {
                             src={card.img_cover} 
                             className="object-cover h-full"
                             loading="eager"
+                            // The hero cards are the LCP element.
+                            fetchPriority="high"
                             width={500}
                             height={360}
                             alt={tAlt(card.id)}

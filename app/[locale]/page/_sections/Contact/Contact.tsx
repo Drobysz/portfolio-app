@@ -1,8 +1,6 @@
 "use client";
 
-import {
-    PixelizedVideoBackground
-} from "@/components/animations/PixelizedVideoBackground/PixelizedVideoBackground";
+import dynamic from "next/dynamic";
 import s from "./style.module.scss";
 import { MainBtn } from "@/components";
 import { useScroll, useTransform, motion } from "framer-motion";
@@ -11,11 +9,22 @@ import { Link, useRouter } from "@/i18n/navigation";
 import cn from "classnames";
 import { press2p } from "@/fonts/fonts";
 import { useTranslations } from "next-intl";
+import { useNearViewport } from "@/hooks";
+
+// Decorative WebGL + 5 MB video: loaded only when the section is close,
+// so it doesn't compete with the hero for bandwidth and main thread.
+const PixelizedVideoBackground = dynamic(
+    () => import(
+        "@/components/animations/PixelizedVideoBackground/PixelizedVideoBackground"
+    ).then((m) => m.PixelizedVideoBackground),
+    { ssr: false },
+);
 
 export const Contact = ()=> {
     const router = useRouter();
     const t = useTranslations("Services.contact");
     const containerRef = useRef<HTMLDivElement | null>(null);
+    const isNear = useNearViewport(containerRef);
     const { scrollYProgress } = useScroll({
         target: containerRef,
         offset: ["start end", "end end"]
@@ -49,10 +58,12 @@ export const Contact = ()=> {
                         scale: scale,
                     }}
                 >
-                    <PixelizedVideoBackground 
-                        videoSrc="/britney.mp4"
-                        reverse
-                    />
+                    {isNear && (
+                        <PixelizedVideoBackground
+                            videoSrc="/britney.mp4"
+                            reverse
+                        />
+                    )}
                     <div 
                         className={s.shader_background_container} 
                     />
