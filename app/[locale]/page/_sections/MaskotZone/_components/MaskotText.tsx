@@ -13,7 +13,7 @@ export const MaskotText = ()=> {
 			"max-[620px]:text-xs",
 			press2p.className
 		)}>
-			{t("description")}
+			Aussi mon point fort est la flexibilité. Je suis prêt à m'adapter à vous. Vous doutez du résultat? Pour le test, je peux faire une page gratuitement. Vous voulez diviser le paiement en parties? Je peux accepter le paiement par versements (klarna). Avez-vous un petit budget? Je peux prendre un tiers du prix en échange d'une Commission.
 		</p>
 	)
 }

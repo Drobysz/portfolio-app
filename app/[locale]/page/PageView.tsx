@@ -10,9 +10,9 @@ export const PageView = ()=> {
     return (
         <>
             <Hero />
+            <Quote />
             <Services />
             <MaskotZone />
-            <Quote />
             <Contact />
         </>
     )

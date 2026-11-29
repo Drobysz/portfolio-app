@@ -29,7 +29,10 @@ export const Quote = ()=> {
                     )}
                     scrollYProgress={scrollYProgress}
                 >
-                    {t("quote")}
+                    Je crée des sites modernes avec des animations complexes
+                    (3D, parallax, interactive, etc.). grâce auxquelles,
+                    le produit ou le service n'est pas simplement décrit
+                    par du texte et des images, mais est visualisé et palpable.
                 </ScrollParagraph>
             </div>
         </section>
