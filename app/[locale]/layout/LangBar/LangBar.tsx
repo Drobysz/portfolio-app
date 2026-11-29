@@ -23,8 +23,6 @@ export const LangBar = ()=> {
         { code: 'en', flag: '🇬🇧' },
         { code: 'de', flag: '🇩🇪' },
         { code: 'fr', flag: '🇫🇷' },
-        { code: 'it', flag: '🇮🇹' },
-        { code: 'ru', flag: '🇷🇺' }
     ];
 
     const data = langs.find((lang) => lang.code === c_l);
