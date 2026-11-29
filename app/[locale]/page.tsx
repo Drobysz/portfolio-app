@@ -2,13 +2,14 @@ import { PageView } from './page/PageView'
 import { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import services from "@/data_json/services.json";
+import { JsonLd } from "@/components";
 import {
     BRAND,
     CONTACT,
     FOUNDER,
     FOUNDER_PROFILES,
     SITE_URL,
-    jsonLd,
+    ORGANIZATION_ID,
     localizedUrl,
     pageMetadata,
 } from "@/helpers/seo";
@@ -43,7 +44,7 @@ export default async function HomePage({
     const seo = await getTranslations({ locale, namespace: "Seo" });
     const svc = await getTranslations({ locale, namespace: "Services" });
 
-    const organizationId = `${SITE_URL}/#organization`;
+    const organizationId = ORGANIZATION_ID;
 
     const structuredData = {
         "@context": "https://schema.org",
@@ -128,10 +129,7 @@ export default async function HomePage({
 
     return (
         <>
-            <script
-                type="application/ld+json"
-                dangerouslySetInnerHTML={{ __html: jsonLd(structuredData) }}
-            />
+            <JsonLd data={structuredData} />
             <PageView />
         </>
     )

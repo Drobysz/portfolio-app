@@ -105,6 +105,47 @@ export const pageMetadata = ({
     };
 };
 
-/** JSON.stringify that is safe to inline inside a <script> tag. */
+/** @id of the ProfessionalService node declared on the home page. */
+export const ORGANIZATION_ID = `${SITE_URL}/#organization`;
+
+/** Short Organization node for other pages to point at the home page one. */
+export const organizationRef = (locale: string) => ({
+    "@type": "ProfessionalService",
+    "@id": ORGANIZATION_ID,
+    name: BRAND,
+    url: localizedUrl(locale, "/"),
+});
+
+/** BreadcrumbList from [name, path] pairs, home first. */
+export const breadcrumbList = (
+    locale: string,
+    items: Array<{ name: string; path: string }>,
+) => ({
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: item.name,
+        item: localizedUrl(locale, item.path),
+    })),
+});
+
+const SCRIPT_UNSAFE: Record<string, string> = {
+    "<": "\\u003c",
+    ">": "\\u003e",
+    "&": "\\u0026",
+    "\u2028": "\\u2028",
+    "\u2029": "\\u2029",
+};
+
+/**
+ * JSON.stringify that is safe to inline inside a <script> tag: no "<" left
+ * to close the tag or open a comment, plus ">", "&" and the JS line
+ * separators for defense in depth. JSON.parse reads the escapes back as is.
+ * Render it through the <JsonLd> component rather than directly.
+ */
 export const jsonLd = (data: unknown) =>
-    JSON.stringify(data).replace(/</g, "\\u003c");
+    JSON.stringify(data).replace(
+        /[<>&\u2028\u2029]/g,
+        (char) => SCRIPT_UNSAFE[char],
+    );

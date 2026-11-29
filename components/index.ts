@@ -10,3 +10,4 @@ export * from "./Btns/LinkImageBtn/LinkImageBtn";
 export * from "./ArticleCV";
 export * from "./Tags";
 export * from "./Btns/MainBtn/MainBtn";
+export * from "./JsonLd/JsonLd";
