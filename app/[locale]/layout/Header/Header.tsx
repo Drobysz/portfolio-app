@@ -39,7 +39,16 @@ export const Header = ({className}: HeaderType)=> {
                 })}
                 isVisible={!isVisible}
             />
-            {canShowPagination && <Navbar />}
+            {/* Always in the HTML and hidden in CSS, so it doesn't pop in
+                after hydration. The key remounts it when the JS breakpoint
+                flips, so the tab cursor re-measures its position. */}
+            <Navbar
+                key={String(canShowPagination)}
+                className={cn({
+                    ["max-[899px]:hidden"]: !isVisible,
+                    ["max-[1119px]:hidden"]: isVisible,
+                })}
+            />
             <div className="flex gap-2 items-center">
                 <DownloadBtn 
                     href="/resume/CV_Drobyshevski.pdf"
