@@ -24,7 +24,7 @@ export const Contact = ()=> {
     const router = useRouter();
     const t = useTranslations("Services.contact");
     const containerRef = useRef<HTMLDivElement | null>(null);
-    const isNear = useNearViewport(containerRef);
+    const isNear = useNearViewport(containerRef, "3000px");
     const { scrollYProgress } = useScroll({
         target: containerRef,
         offset: ["start end", "end end"]
