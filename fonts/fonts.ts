@@ -32,21 +32,21 @@ export const inter = Inter({
 
 // Local fonts
 export const skp59 = localFont({
-  src: "./SK_P59.ttf"
+  src: "./SK_P59.woff2"
 });
 
 export const avenir = localFont({
-  src: "./Avenir.ttf"
+  src: "./Avenir.woff2"
 });
 
 export const impact = localFont({
-  src: "./impact.ttf"
+  src: "./impact.woff2"
 });
 
 export const doppelganger = localFont({
-  src: "./Doppelganger-Display.ttf"
+  src: "./Doppelganger-Display.woff2"
 });
 
 export const tronecal = localFont({
-  src: "./TRONECAL.ttf"
+  src: "./TRONECAL.woff2"
 });
