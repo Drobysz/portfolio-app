@@ -1,25 +1,25 @@
 [
     {
         "id": "showcase",
-        "price": 240,
+        "price": 400,
         "comission": "0%"
     },
 
     {
         "id": "ecommerce",
-        "price": 480,
+        "price": 720,
         "comission": "2-5%"
     },
 
     {
-        "id": "platform",
+        "id": "reservation",
         "price": 720,
-        "comission": "3-5%"
+        "comission": "2-4%"
     },
 
     {
-        "id": "reservation",
-        "price": 540,
-        "comission": "2-4%"
+        "id": "platform",
+        "price": 1500,
+        "comission": "3-5%"
     }
 ]
