@@ -4,14 +4,24 @@
     @apply py-20 px-4 
         flex flex-col
         items-center
-        gap-8;
+        gap-8
+        max-[530px]:px-0
+        max-[530px]:py-7;
+}
+
+.title {
+    @apply text-white 
+        text-9xl 
+        font-bold
+        max-[530px]:text-8xl;
 }
 
 .faq_list {
     @apply flex 
         flex-col 
         gap-3 
-        max-w-150;
+        max-w-150
+        max-[530px]:gap-1.5;
 }
 
 .faq_element {
@@ -21,12 +31,16 @@
         rounded-2xl
         border
         border-zinc-500
-        bg-neutral-800;
+        bg-neutral-800
+        max-[720px]:p-3.5
+        max-[530px]:p-2.5
+        max-[530px]:rounded-xl;
 
     &__upper_part {
         @apply flex 
             items-center 
-            gap-8;
+            gap-8
+            max-[530px]:gap-4;
     }
 
     &__title {
@@ -34,7 +48,11 @@
             pb-0.5 text-2xl
             transition-transform 
             ease-in 
-            duration-150;
+            duration-150
+            max-[720px]:text-xl
+            max-[530px]:text-base
+            max-[530px]:leading-4
+            max-[420px]:text-sm;
     }
 
     &__title_arrow_space {
@@ -47,7 +65,8 @@
     &__enum_tag {
         @apply text-2xl 
             transition-transform 
-            ease-in duration-200;
+            ease-in duration-200
+            max-[530px]:text-lg;
     }
 
     &__arrow {
@@ -57,6 +76,9 @@
 
     &__desc {
         @apply text-xs pt-5
-            text-zinc-300/80;
+            text-zinc-300/80
+            max-[720px]:text-[10px]
+            max-[530px]:text-[8px]
+            max-[530px]:pt-2;
     }
 }

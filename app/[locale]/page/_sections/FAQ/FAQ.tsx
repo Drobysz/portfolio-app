@@ -98,7 +98,7 @@ export const FAQ = ()=> {
         >
             <h2 className={cn(
                 handjet.className,
-                "text-white text-9xl font-bold"
+                s.title
             )}>
                 {t("title")}
             </h2>
