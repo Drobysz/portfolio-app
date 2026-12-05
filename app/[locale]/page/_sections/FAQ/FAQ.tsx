@@ -6,7 +6,6 @@ import faqs from "@/data_json/faq.json";
 import { 
     bagel_fat_one,
     handjet,
-    inter,
     press2p
 } from "@/fonts/fonts";
 import cn from "classnames";

@@ -10,7 +10,12 @@
 }
 
 .title {
-    @apply text-white 
+    @apply bg-clip-text 
+        text-transparent
+        bg-linear-to-b 
+        leading-28
+        from-neutral-300
+        to-neutral-800
         text-9xl 
         font-bold
         max-[530px]:text-8xl;
