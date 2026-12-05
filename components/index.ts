@@ -1,6 +1,6 @@
 export * from "./Btns/DownloadBtn/DownloadBtn";
 export * from "./NavBar/NavBar";
-export * from "./ContainerTextFlip/ContainerTextFlip";
+export * from "./animations/ContainerTextFlip/ContainerTextFlip";
 export * from "./BubleText/BubleText";
 export * from "./Logo";
 export * from "./SMbar/SMbar";
