@@ -85,6 +85,55 @@
       "linkedin": "My LinkedIn",
       "githubAlt": "Alexander Drobysz's GitHub profile with his web project repositories",
       "linkedinAlt": "LinkedIn profile of Alexander Drobysz, founder of Drobysz Web"
+    },
+    "faq": {
+      "title": "FAQ",
+      "items": {
+        "1": {
+          "question": "What tools do you use to build websites?",
+          "response": "I don't use a CMS: I code every site myself with Next.js, React, TypeScript, Laravel and other tools. This lets me build optimized websites and gives you more control over your site's functionality."
+        },
+        "2": {
+          "question": "Which payment methods do you accept?",
+          "response": "I accept the most popular payment methods in the EU: bank cards, PayPal, Apple Pay, Google Pay, Samsung Pay and Amazon Pay. I also accept Klarna and PayPal instalments, so you can pay for my services in 4 parts."
+        },
+        "3": {
+          "question": "How does our collaboration work?",
+          "response": "I write the code of your site, then listen to your suggestions for changes. Once all the changes are done, the site goes live. After that, you pay for your domain once a year and for server hosting every month. I maintain the site for free for the first 2 months, then for 15 euros per month."
+        },
+        "4": {
+          "question": "Do you offer website redesigns?",
+          "response": "Yes. I can take over an existing site to rethink its visual identity, UX, content, technical structure and full-stack development."
+        },
+        "5": {
+          "question": "Do I have to provide the texts and images?",
+          "response": "Ideally yes, as it speeds up the project. I can help you structure the pages and choose the visuals."
+        },
+        "6": {
+          "question": "Is SEO included in the website creation?",
+          "response": "The service includes SEO structure, tags, metadata, URLs, performance and technical optimizations."
+        },
+        "7": {
+          "question": "Can you build a multilingual website?",
+          "response": "Yes. I can design and develop multilingual websites with a suitable architecture, separate language versions and consistent hreflang tag management."
+        },
+        "8": {
+          "question": "Can you connect my site to external tools?",
+          "response": "Yes, external tools can be connected as long as they provide an API."
+        },
+        "9": {
+          "question": "Do you work with communication agencies?",
+          "response": "Yes. I can work as a subcontractor or as extra full-stack development capacity for your team."
+        },
+        "10": {
+          "question": "Do you work with companies all over France?",
+          "response": "Yes. Based in Champs-sur-Marne (Île-de-France), I support companies all over France and abroad. Meetings, workshops and approvals can all be done remotely."
+        },
+        "11": {
+          "question": "What if my project has a small budget?",
+          "response": "If your budget is small and you plan to sell something on your site, you can pay 40% of the original price, and in return I take a commission on the sales made through your site."
+        }
+      }
     }
   },
   "Resume": {

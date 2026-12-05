@@ -85,6 +85,55 @@
       "linkedin": "Mein LinkedIn",
       "githubAlt": "GitHub-Profil von Alexander Drobysz mit seinen Webprojekt-Repositories",
       "linkedinAlt": "LinkedIn-Profil von Alexander Drobysz, Gründer von Drobysz Web"
+    },
+    "faq": {
+      "title": "FAQ",
+      "items": {
+        "1": {
+          "question": "Mit welchen Tools erstellst du Websites?",
+          "response": "Ich nutze kein CMS, sondern programmiere jede Website selbst mit Next.js, React, TypeScript, Laravel und weiteren Tools. So entstehen optimierte Websites, und du hast mehr Kontrolle über die Funktionen deiner Seite."
+        },
+        "2": {
+          "question": "Welche Zahlungsmethoden gibt es?",
+          "response": "Ich akzeptiere die gängigsten Zahlungsmethoden in der EU: Bankkarte, PayPal, Apple Pay, Google Pay, Samsung Pay und Amazon Pay. Außerdem kannst du mit Klarna oder PayPal in 4 Raten bezahlen."
+        },
+        "3": {
+          "question": "Wie läuft unsere Zusammenarbeit ab?",
+          "response": "Ich programmiere deine Website und nehme danach deine Änderungswünsche auf. Sobald alle Änderungen umgesetzt sind, geht die Website live. Danach zahlst du einmal im Jahr für deine Domain und jeden Monat für das Server-Hosting. In den ersten 2 Monaten übernehme ich die Wartung kostenlos, danach für 15 Euro pro Monat."
+        },
+        "4": {
+          "question": "Bietest du auch Website-Redesigns an?",
+          "response": "Ja. Ich kann eine bestehende Website übernehmen und ihr visuelles Erscheinungsbild, die UX, die Inhalte, die technische Struktur und die Full-Stack-Entwicklung neu denken."
+        },
+        "5": {
+          "question": "Muss ich die Texte und Bilder selbst liefern?",
+          "response": "Idealerweise ja, denn das beschleunigt das Projekt. Ich helfe dir gern dabei, die Seiten zu strukturieren und die Bilder auszuwählen."
+        },
+        "6": {
+          "question": "Ist Suchmaschinenoptimierung (SEO) inklusive?",
+          "response": "Die Leistung umfasst SEO-Struktur, Tags, Metadaten, URLs, Performance und technische Optimierungen."
+        },
+        "7": {
+          "question": "Kannst du eine mehrsprachige Website erstellen?",
+          "response": "Ja. Ich konzipiere und entwickle mehrsprachige Websites mit passender Architektur, getrennten Sprachversionen und einer konsistenten Verwaltung der hreflang-Tags."
+        },
+        "8": {
+          "question": "Kannst du meine Website mit externen Tools verbinden?",
+          "response": "Ja, externe Tools lassen sich anbinden, sofern sie eine API anbieten."
+        },
+        "9": {
+          "question": "Arbeitest du mit Kommunikationsagenturen zusammen?",
+          "response": "Ja. Ich kann als Subunternehmer oder als Verstärkung deines Teams in der Full-Stack-Entwicklung arbeiten."
+        },
+        "10": {
+          "question": "Arbeitest du mit Unternehmen in ganz Frankreich?",
+          "response": "Ja. Von Champs-sur-Marne (Île-de-France) aus betreue ich Unternehmen in ganz Frankreich und international. Abstimmungen, Workshops und Freigaben können komplett remote stattfinden."
+        },
+        "11": {
+          "question": "Was tun, wenn mein Projekt nur ein kleines Budget hat?",
+          "response": "Wenn dein Budget klein ist und du über deine Website etwas verkaufen möchtest, kannst du 40 % des ursprünglichen Preises zahlen. Im Gegenzug erhalte ich eine Provision auf die Verkäufe über deine Website."
+        }
+      }
     }
   },
   "Resume": {

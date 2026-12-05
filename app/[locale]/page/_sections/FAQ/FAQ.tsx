@@ -13,6 +13,7 @@ import cn from "classnames";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import { FaqCardInterface } from "./FAQ.interface";
+import { useTranslations } from "next-intl";
 
 const FaqCard = ({
     faqEl,
@@ -20,6 +21,7 @@ const FaqCard = ({
     questionId,
     handleClick,
 }: FaqCardInterface)=> {
+    const t = useTranslations("Home.faq.items");
     const [hover, setHover] = useState(false);
     const isChosen = faqId + 1 === questionId;
 
@@ -46,7 +48,7 @@ const FaqCard = ({
                         s.faq_element__title,
                         { ["scale-103"]: hover && !isChosen }
                     )}>
-                        {faqEl.question}
+                        {t(`${faqEl.id}.question`)}
                     </motion.h3>
 
                     <ArrowUpRight 
@@ -76,7 +78,7 @@ const FaqCard = ({
                                 press2p.className,
                                 s.faq_element__desc
                         )}>
-                            {faqEl.response}
+                            {t(`${faqEl.id}.response`)}
                         </p>
                     </motion.div>
                 }
@@ -86,6 +88,7 @@ const FaqCard = ({
 }
 
 export const FAQ = ()=> {
+    const t = useTranslations("Home.faq");
     const [questionId, setQuestionId] = useState(1);
     const handleClick = (id: number)=> setQuestionId(id);
 
@@ -97,7 +100,7 @@ export const FAQ = ()=> {
                 handjet.className,
                 "text-white text-9xl font-bold"
             )}>
-                FAQ
+                {t("title")}
             </h2>
 
             <ul className={s.faq_list}>

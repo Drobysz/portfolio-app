@@ -85,6 +85,55 @@
       "linkedin": "Mon LinkedIn",
       "githubAlt": "Profil GitHub d'Alexander Drobysz avec ses dépôts de projets web",
       "linkedinAlt": "Profil LinkedIn d'Alexander Drobysz, fondateur de Drobysz Web"
+    },
+    "faq": {
+      "title": "FAQ",
+      "items": {
+        "1": {
+          "question": "Quels outils utilisez-vous pour créer vos sites ?",
+          "response": "Je n'utilise aucun CMS : je code moi-même chaque site avec Next.js, React, TypeScript, Laravel, etc. Cela permet de créer des sites optimisés et vous donne plus de contrôle sur les fonctionnalités de votre site."
+        },
+        "2": {
+          "question": "Quels sont les moyens et modalités de paiement ?",
+          "response": "J'accepte les moyens de paiement les plus courants en Europe : carte bancaire, PayPal, Apple Pay, Google Pay, Samsung Pay et Amazon Pay. J'accepte aussi Klarna et PayPal, pour vous permettre de payer mes services en 4 fois."
+        },
+        "3": {
+          "question": "Comment se déroule notre collaboration ?",
+          "response": "J'écris le code de votre site, puis j'écoute vos demandes de modifications. Une fois toutes les modifications validées, le site est mis en production. Ensuite, vous payez votre nom de domaine une fois par an et l'hébergement du serveur chaque mois. J'assure la maintenance du site gratuitement pendant les 2 premiers mois, puis pour 15 euros par mois."
+        },
+        "4": {
+          "question": "Proposez-vous la refonte de sites web ?",
+          "response": "Oui. Je peux reprendre un site existant pour repenser son identité visuelle, son UX, ses contenus, sa structure technique et son développement full-stack."
+        },
+        "5": {
+          "question": "Dois-je fournir les textes et les images ?",
+          "response": "Idéalement oui, c'est ce qui accélère le projet. Je peux vous aider à structurer les pages et à choisir les visuels."
+        },
+        "6": {
+          "question": "Le référencement naturel (SEO) est-il inclus dans la création ?",
+          "response": "La prestation inclut la structure SEO, les balises, les métadonnées, les URL, la performance et les optimisations techniques."
+        },
+        "7": {
+          "question": "Pouvez-vous créer un site multilingue ?",
+          "response": "Oui. Je peux concevoir et développer des sites multilingues avec une architecture adaptée, des versions linguistiques distinctes et une gestion cohérente des balises hreflang."
+        },
+        "8": {
+          "question": "Pouvez-vous connecter mon site à des outils externes ?",
+          "response": "Oui, il est possible de connecter des outils externes s'ils proposent une API."
+        },
+        "9": {
+          "question": "Travaillez-vous avec des agences de communication ?",
+          "response": "Oui. Je peux intervenir en sous-traitance ou en renfort d'équipe sur le développement full-stack."
+        },
+        "10": {
+          "question": "Travaillez-vous avec des entreprises partout en France ?",
+          "response": "Oui. Basé à Champs-sur-Marne (Île-de-France), j'accompagne des entreprises partout en France et à l'international. Les échanges, ateliers et validations peuvent se faire à distance."
+        },
+        "11": {
+          "question": "Que faire si mon projet a un petit budget ?",
+          "response": "Si votre budget est limité et que vous comptez vendre quelque chose sur votre site, vous pouvez payer 40 % du prix initial ; en contrepartie, je prends une commission sur les ventes réalisées sur votre site."
+        }
+      }
     }
   },
   "Resume": {

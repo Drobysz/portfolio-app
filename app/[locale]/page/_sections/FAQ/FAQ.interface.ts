@@ -1,7 +1,5 @@
 export type FaqElement = {
     id: number;
-    question: string;
-    response: string;
 };
 
 export interface FaqCardInterface {
