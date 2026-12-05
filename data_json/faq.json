@@ -1,0 +1,57 @@
+[
+    {
+        "id": 1,
+        "question": "What tools are used to build your websites?",
+        "response": "I don't use any CMS, I write sites by myself with Next.js, React, TypeScript, Laravel, etc. It enables creation of optimized websites and gives you more control over your site functionality."
+    },
+    {
+        "id": 2,
+        "question": "What are the payment methods and forms?",
+        "response": "I accept payment with the most popular methods in EU: CB cards, Paypal, Apple, Google, Samsung and Amazon pay. I also accept payments with Klarna and Paypal, so you can pay for my services in 4 parts."
+    },
+    {
+        "id": 3,
+        "question": "How is our cooperation going?",
+        "response": "I'm writing the site code, and after writing it, I'll listen to your suggestions for edits. When all the edits are satisfied, the site goes into production. Next, you will have to pay once a year for your domain and every month for hosting the server. I carry out the maintenance of the site for the first 2 months for free, and after that for 15 euros per month."
+    },
+    {
+        "id": 4,
+        "question": "Do you propose the redesign of websites?",
+        "response": "Yes. I can take over an existing site to rethink its visual identity, its UX, its contents, its technical structure and its full-stack development."
+    },
+    {
+        "id": 5,
+        "question": "Do I have to provide the texts and images?",
+        "response": "Ideally yes, this is what speeds up the project. I can help you structure the pages and choose the visuals."
+    },
+    {
+        "id": 6,
+        "question": "Is SEO natural referencing included in the creation?",
+        "response": "The service includes SEO structure, tags, metadata, URLs, performance and technical optimizations."
+    },
+    {
+        "id": 7,
+        "question": "Pouvez-vous créer un site multilingue?",
+        "response": "Yes. I can design and develop multilingual websites with an adapted architecture, distinct language versions and consistent management of hreflang tags."
+    },
+    {
+        "id": 8,
+        "question": "Can you connect my site to external tools?",
+        "response": "Yes, it's possible to connect external tools if they provide an API."
+    },
+    {
+        "id": 9,
+        "question": "Do you work with communication agencies?",
+        "response": "Yes. I can work as a subcontractor or as a team reinforcement on full-stack development."
+    },
+    {
+        "id": 10,
+        "question": "Do you work with companies all over France?",
+        "response": "Yes. Based in Champs-sur-Marne (Ile-de-France), I support companies all over France and internationally. Exchanges, workshops and validations can be carried out remotely."
+    },
+    {
+        "id": 11,
+        "question": "What to do if I have a low budget project?",
+        "response": "If you've a low budget project and you're going to sell something on your site, you can pay 40% of the original price and I'll put a commission on sells on your site in return."
+    }
+]

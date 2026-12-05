@@ -4,6 +4,7 @@ import {
     MaskotZone,
     Quote,
     Contact,
+    FAQ,
 } from "./_sections"
 
 export const PageView = ()=> {
@@ -13,6 +14,7 @@ export const PageView = ()=> {
             <Quote />
             <Services />
             <MaskotZone />
+            <FAQ />
             <Contact />
         </>
     )

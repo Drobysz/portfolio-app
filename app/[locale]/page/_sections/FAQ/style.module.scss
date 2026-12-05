@@ -1,0 +1,62 @@
+@reference "tailwindcss";
+
+.section {
+    @apply py-20 px-4 
+        flex flex-col
+        items-center
+        gap-8;
+}
+
+.faq_list {
+    @apply flex 
+        flex-col 
+        gap-3 
+        max-w-150;
+}
+
+.faq_element {
+    @apply w-full p-5
+        shrink-0
+        text-white
+        rounded-2xl
+        border
+        border-zinc-500
+        bg-neutral-800;
+
+    &__upper_part {
+        @apply flex 
+            items-center 
+            gap-8;
+    }
+
+    &__title {
+        @apply leading-6 
+            pb-0.5 text-2xl
+            transition-transform 
+            ease-in 
+            duration-150;
+    }
+
+    &__title_arrow_space {
+        @apply flex 
+            justify-between 
+            items-center 
+            w-full;
+    }
+
+    &__enum_tag {
+        @apply text-2xl 
+            transition-transform 
+            ease-in duration-200;
+    }
+
+    &__arrow {
+        @apply transition-transform 
+            ease-in duration-150;
+    }
+
+    &__desc {
+        @apply text-xs pt-5
+            text-zinc-300/80;
+    }
+}
