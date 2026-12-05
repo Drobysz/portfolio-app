@@ -51,12 +51,14 @@ const FaqCard = ({
                         {t(`${faqEl.id}.question`)}
                     </motion.h3>
 
-                    <ArrowUpRight 
-                        className={cn(
-                            s.faq_element__arrow, 
-                            { ["rotate-45"]: hover || isChosen }
-                        )}
-                    />
+                    <div className={s.faq_element__arrow_wrap}>
+                        <ArrowUpRight 
+                            className={cn(
+                                s.faq_element__arrow, 
+                                { ["rotate-45"]: hover || isChosen }
+                            )}
+                        />
+                    </div>
                 </div>
             </div>
 
