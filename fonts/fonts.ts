@@ -1,7 +1,9 @@
 // Google fonts import
 import { 
   Inter, Bagel_Fat_One, Handjet,
-  Press_Start_2P, Golos_Text
+  Press_Start_2P, Golos_Text,
+  Jersey_10,
+  
 } from 'next/font/google';
 
 // Local font tool
@@ -12,7 +14,11 @@ import localFont from 'next/font/local'
 export const press2p = Press_Start_2P({
     weight: '400',
     subsets: ['latin']
-  });
+});
+
+export const jersey10 = Jersey_10({
+	weight: "400",
+});
 
 export const handjet = Handjet({
     weight: '400',

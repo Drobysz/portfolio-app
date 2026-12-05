@@ -1,10 +1,11 @@
 import {
     Hero,
     Services,
+    CollaborationScheme,
     MaskotZone,
     Quote,
-    Contact,
     FAQ,
+    Contact,
 } from "./_sections"
 
 export const PageView = ()=> {
@@ -13,6 +14,7 @@ export const PageView = ()=> {
             <Hero />
             <Quote />
             <Services />
+            <CollaborationScheme />
             <MaskotZone />
             <FAQ />
             <Contact />

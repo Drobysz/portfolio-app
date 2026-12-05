@@ -1,0 +1,48 @@
+@reference "tailwindcss";
+
+.desc_wrap {
+    @apply bg-[#161616]
+        rounded-2xl
+        text-white
+        p-5
+        shrink-0
+        w-full
+        max-w-250
+        flex flex-col
+        gap-4
+        max-[680px]:p-3.5
+        max-[680px]:rounded-xl
+        max-[680px]:gap-2;
+}
+
+.desc {
+    @apply text-4xl
+        max-[680px]:text-xl;
+}
+
+.stage_btn_container {
+    @apply flex gap-2
+        flex-wrap
+        min-[800px]:hidden;
+}
+
+.stage_btn {
+    @apply rounded-lg
+        bg-zinc-600
+        px-2
+        whitespace-nowrap
+        hover:bg-zinc-600/50
+        max-[680px]:text-sm
+        max-[680px]:py-1;
+
+    transition: 
+        color 0.2s ease-out,
+        scale 0.2s ease-out,
+        opacity 0.2s ease-out;
+
+    &__chosen {
+        @apply bg-white 
+            text-zinc-600;
+    }
+}
+

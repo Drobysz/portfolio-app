@@ -1,0 +1,38 @@
+@reference "tailwindcss";
+
+.title {
+    @apply text-6xl
+        font-black       
+        text-center
+        bg-clip-text 
+        text-transparent
+        bg-linear-to-b 
+        leading-18
+        from-neutral-200
+        to-neutral-600
+        max-[560px]:text-5xl
+        max-[460px]:leading-12;
+}
+
+.card_section {
+    @apply flex 
+        flex-col 
+        justify-center
+        items-center
+        gap-2
+        pt-10 
+        pb-50
+        max-[560px]:pt-5
+        max-[560px]:pb-30;
+}
+
+.inner_content {
+    @apply grid
+        grid-cols-2
+        gap-x-2
+        max-w-250
+        shrink-0
+        w-full
+        max-[800px]:grid-cols-1
+        ;
+}

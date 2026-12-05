@@ -1,0 +1,63 @@
+@reference "tailwindcss";
+
+.stages_list {
+    @apply flex 
+        flex-col 
+        gap-1.5
+        text-zinc-300
+        w-full;
+}
+
+.stage_card {
+    @apply p-6
+        flex 
+        items-center
+        rounded-2xl
+        justify-between
+        gap-2
+        bg-[#161616]
+        transition-transform
+        duration-200
+        w-full
+        shrink-0
+        cursor-pointer
+        active:scale-99;
+
+    &__chosen {
+        @apply
+            cursor-auto;
+    }
+
+    &__enum_tag {
+        @apply text-3xl 
+            transition-transform 
+            ease-in duration-200
+            leading-7
+            max-[530px]:text-lg
+            overflow-hidden;
+    }
+
+    &__title {
+        @apply leading-6 
+            text-3xl
+            transition-transform 
+            ease-in
+            duration-150
+            max-[720px]:text-xl
+            max-[530px]:text-base
+            max-[530px]:leading-4
+            max-[420px]:text-sm;
+    }
+
+    &__arrow {
+        @apply transition-transform
+            duration-300
+            ease-in-out
+            w-10 h-10
+            flex
+            justify-center
+            items-center
+            max-[530px]:w-5
+            max-[530px]:h-5;
+    }
+}
