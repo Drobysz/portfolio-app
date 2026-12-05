@@ -1,7 +1,7 @@
 // Google fonts import
 import { 
   Inter, Bagel_Fat_One, Handjet,
-  Press_Start_2P
+  Press_Start_2P, Golos_Text
 } from 'next/font/google';
 
 // Local font tool
@@ -25,6 +25,13 @@ export const bagel_fat_one = Bagel_Fat_One({
   });
 
 export const inter = Inter({
+    subsets: ['latin'],
+    display: 'swap',
+  });
+
+// Font of dp-carrelage.online, used by the CollaborationStagesAnimation mockup
+export const golos_text = Golos_Text({
+    weight: ['400', '500', '600'],
     subsets: ['latin'],
     display: 'swap',
   });
