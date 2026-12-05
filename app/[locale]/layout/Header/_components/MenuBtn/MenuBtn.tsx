@@ -5,6 +5,7 @@ import { useContext, useEffect } from "react";
 import { AppContext } from "@/app/[locale]/context/app.context";
 import cn from "classnames";
 import { useTranslations } from "next-intl";
+import s from "./style.module.scss";
 
 export const MenuBtn = ({className}: {className: string})=> {
     const { isMenuOpened, setMenuOpened } = useContext(AppContext);
@@ -26,7 +27,12 @@ export const MenuBtn = ({className}: {className: string})=> {
     },[setMenuOpened]);
 
     return (
-        <div className={cn("hover:opacity-80 hover:scale-105 transition-all duration-200 ", className)}>
+        <button 
+            className={cn(
+                s.menu_btn, 
+                className
+            )
+        }>
             {!isMenuOpened && (
                 <Image 
                     src="/menu.svg"
@@ -47,6 +53,6 @@ export const MenuBtn = ({className}: {className: string})=> {
                     onClick={()=> setMenuOpened(false)}
                 />
             )}
-        </div>
+        </button>
     );
 };

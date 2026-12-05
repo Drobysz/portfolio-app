@@ -1,0 +1,8 @@
+@reference "tailwindcss";
+
+.menu_btn {
+    @apply hover:opacity-80 
+        hover:scale-105 
+        transition-all 
+        duration-200;
+}
