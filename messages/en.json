@@ -86,6 +86,27 @@
       "githubAlt": "Alexander Drobysz's GitHub profile with his web project repositories",
       "linkedinAlt": "LinkedIn profile of Alexander Drobysz, founder of Drobysz Web"
     },
+    "collaboration": {
+      "title": "Let's create something together",
+      "stages": {
+        "wireframe": {
+          "title": "Wireframe and mockup creation",
+          "description": "Defining your needs and creating a mockup."
+        },
+        "development": {
+          "title": "Development",
+          "description": "Building the website: creating components, sections, animations and 3D objects."
+        },
+        "review": {
+          "title": "Review with client",
+          "description": "Discussing the current state of the website, identifying changes and implementing them."
+        },
+        "production": {
+          "title": "Launch",
+          "description": "Setting up the infrastructure, deploying the project and launching the website."
+        }
+      }
+    },
     "faq": {
       "title": "FAQ",
       "items": {
