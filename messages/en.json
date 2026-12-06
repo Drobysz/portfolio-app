@@ -165,61 +165,58 @@
       "education": "Education / Certificates"
     },
     "about": {
-      "text": "Freelance developer focused on e-commerce solutions, with experience building Telegram bots and sales-oriented websites. I deliver end-to-end projects for small and medium-sized businesses: sales automation, payment management, development, deployment and customer support. I am currently in my first year of BUT Informatique at IUT de Marne-la-Vallee, while continuing to develop my programming skills independently."
+      "text": "Creative full-stack developer specializing in immersive web experiences: 3D (Three.js), scroll animations, parallax and complex interactions. I cover the entire process, from implementing demanding designs to backend development (Laravel, REST API) and deployment, delivering spectacular sites that remain fast, maintainable and connected to business tools."
     },
     "skills": {
       "categories": {
         "0": "Front-end",
-        "1": "Back-end",
-        "2": "DevOps"
+        "1": "Creative / Motion",
+        "2": "SEO & Performance",
+        "3": "Back-end",
+        "4": "DevOps",
+        "5": "Methods",
+        "6": "AI"
       }
     },
     "experience": {
       "0": {
-        "duration": "May 2026 - present",
+        "duration": "May 2023 – October 2026 (3.5 years)",
         "jobs": {
           "0": {
-            "position": "Digital Harbor",
+            "position": "Front-end developer at DFclub (an online learning platform)",
             "tasks": {
-              "0": "Creation and management of an online store offering subscriptions to popular AI services, grouped into a single subscription."
-            }
-          },
-          "1": {
-            "position": "Ewenli Licenses",
-            "tasks": {
-              "0": "Creation and management of a marketplace dedicated to beat licenses.",
-              "1": "Sale of subscriptions to a copyright protection service."
+              "0": "Built the platform storefront from scratch (Next.js, React, TypeScript): course catalogue, product pages and user journeys.",
+              "1": "Designed the front-end architecture: project structure, reusable components, state management (Zustand) and code conventions.",
+              "2": "Integrated the REST API from scratch: typed service layer, authentication, error handling and loading states.",
+              "3": "Used AI-assisted development (Codex) to accelerate prototyping and delivery, with systematic review and testing of generated code.",
+              "4": "Worked in Scrum: broke down and estimated front-end tasks and delivered features each sprint.",
+              "5": "Optimized SEO and performance: server-side rendering and dynamic metadata."
             }
           }
         }
       },
       "1": {
-        "duration": "June 2024 - present",
+        "duration": "May 2025 – present (1 year)",
         "jobs": {
           "0": {
-            "position": "Freelance developer (Telegram bots & e-commerce web)",
+            "position": "Freelance full-stack developer",
             "tasks": {
-              "0": "Developed e-commerce Telegram bots for selling services and digital products with Telegram Bot API and payments, improving sales automation for SMEs.",
-              "1": "Designed and deployed complete online sales solutions, including payment management, subscriptions and customer support, from conception to deployment.",
-              "2": "Built conversion-oriented websites for selling music licenses and additional services such as late checkout and pet-friendly options, improving offer clarity and user experience.",
-              "3": "Provided post-delivery maintenance and technical support, ensuring the stability of production solutions."
-            }
-          },
-          "1": {
-            "position": "E-commerce",
-            "tasks": {
-              "0": "Sold subscriptions to online services through an e-commerce Telegram bot, covering full project management, development, deployment and customer support."
+              "0": "Created immersive websites for SMEs: 3D scenes (Three.js), parallax, scroll animations and micro-interactions, from design to launch.",
+              "1": "Built full-stack web applications (React/Next.js + Laravel): e-commerce, bookings, subscriptions and customer portals, with payment integration (Stripe, Payoneer).",
+              "2": "Produced AI-assisted 3D assets and visuals (Claude Code), then integrated them into Three.js scenes.",
+              "3": "Managed projects end to end with clients: scoping, design, development, deployment (Docker, Nginx) and maintenance.",
+              "4": "Built automations and Telegram bots connected to external services and payments."
             }
           }
         }
       },
       "2": {
-        "duration": "April 2023 - August 2023",
+        "duration": "April 2023 – August 2023",
         "jobs": {
           "0": {
-            "position": "Translator",
+            "position": "Translator (English → Russian) — Unbabel",
             "tasks": {
-              "0": "English to Russian translation on the Unbabel platform."
+              "0": "Translated and localized client content from English to Russian on the Unbabel platform."
             }
           }
         }

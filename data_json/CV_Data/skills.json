@@ -1,6 +1,50 @@
 {
-    "Front-end": ["JS", "React.js", "Next.js", "Vite.js", "Typescript", "Three.js", "Tailwind", 
-        "SASS", "Framer-motion"],
-    "Back-end": ["PHP OOP", "Laravel", "Redis", "MySQL"],
-    "Devops": ["Docker", "Nginx", "Amazon S3"]
+    "Front-end": [
+        "JavaScript",
+        "React.js",
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Zustand",
+        "HTML5",
+        "CSS3"
+    ],
+    "Creative / Motion": [
+        "Three.js",
+        "Figma",
+        "GSAP/ScrollTrigger",
+        "React Three Fiber",
+        "Lenis",
+        "GLSL/shaders"
+    ],
+    "SEO & Performance": [
+        "SSR/SSG/ISR (Next.js)",
+        "meta & Open Graph",
+        "JSON-LD",
+        "sitemap",
+        "Core Web Vitals",
+        "Lighthouse"
+    ],
+    "Back-end": [
+        "PHP",
+        "Laravel",
+        "REST API",
+        "MySQL",
+        "PostgreSQL"
+    ],
+    "DevOps": [
+        "Git",
+        "Docker",
+        "Nginx",
+        "AWS S3"
+    ],
+    "Méthodes": [
+        "Agile (Scrum)",
+        "Jira"
+    ],
+    "IA": [
+        "Claude Code",
+        "Codex",
+        "Vercel AI SDK"
+    ]
 }

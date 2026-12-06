@@ -165,61 +165,58 @@
       "education": "Ausbildung / Zertifikate"
     },
     "about": {
-      "text": "Freelance-Entwickler mit Fokus auf E-Commerce-Losungen und Erfahrung in der Entwicklung von Telegram-Bots sowie verkaufsorientierten Websites. Ich setze End-to-End-Projekte fur kleine und mittlere Unternehmen um: Vertriebsautomatisierung, Zahlungsverwaltung, Entwicklung, Deployment und Kundensupport. Derzeit bin ich im ersten Jahr des BUT Informatique am IUT de Marne-la-Vallee und entwickle meine Programmierkenntnisse parallel selbststandig weiter."
+      "text": "Kreativer Full-Stack-Entwickler, spezialisiert auf immersive Web-Erlebnisse: 3D (Three.js), Scroll-Animationen, Parallax und komplexe Interaktionen. Ich decke den gesamten Prozess ab – von der Umsetzung anspruchsvoller Designs über das Backend (Laravel, REST API) bis zum Deployment – und liefere eindrucksvolle Websites, die schnell, wartbar und mit Geschäftsanwendungen verbunden bleiben."
     },
     "skills": {
       "categories": {
         "0": "Front-end",
-        "1": "Back-end",
-        "2": "DevOps"
+        "1": "Creative / Motion",
+        "2": "SEO & Performance",
+        "3": "Back-end",
+        "4": "DevOps",
+        "5": "Methoden",
+        "6": "KI"
       }
     },
     "experience": {
       "0": {
-        "duration": "Mai 2026 - heute",
+        "duration": "Mai 2023 – Oktober 2026 (3,5 Jahre)",
         "jobs": {
           "0": {
-            "position": "Digital Harbor",
+            "position": "Front-End-Entwickler bei DFclub (einer Online-Lernplattform)",
             "tasks": {
-              "0": "Aufbau und Verwaltung eines Onlineshops, der Abonnements fur beliebte KI-Dienste in einem einzigen Abo bundelt."
-            }
-          },
-          "1": {
-            "position": "Ewenli Licenses",
-            "tasks": {
-              "0": "Aufbau und Verwaltung eines Marktplatzes fur Beat-Lizenzen.",
-              "1": "Verkauf von Abonnements fur einen Dienst zum Schutz von Urheberrechten."
+              "0": "Storefront der Plattform von Grund auf entwickelt (Next.js, React, TypeScript): Kurskatalog, Produktseiten und Nutzerabläufe.",
+              "1": "Front-End-Architektur konzipiert: Projektstruktur, wiederverwendbare Komponenten, Zustandsverwaltung (Zustand) und Codekonventionen.",
+              "2": "REST-API von Grund auf integriert: typisierte Service-Schicht, Authentifizierung, Fehlerbehandlung und Ladezustände.",
+              "3": "KI-gestützte Entwicklung (Codex) zur Beschleunigung von Prototyping und Auslieferung eingesetzt, mit systematischer Prüfung und Tests des generierten Codes.",
+              "4": "In Scrum gearbeitet: Front-End-Aufgaben aufgeteilt und geschätzt sowie in jedem Sprint Funktionen ausgeliefert.",
+              "5": "SEO und Performance optimiert: serverseitiges Rendering und dynamische Metadaten."
             }
           }
         }
       },
       "1": {
-        "duration": "Juni 2024 - heute",
+        "duration": "Mai 2025 – heute (1 Jahr)",
         "jobs": {
           "0": {
-            "position": "Freelance-Entwickler (Telegram-Bots & E-Commerce-Web)",
+            "position": "Freiberuflicher Full-Stack-Entwickler",
             "tasks": {
-              "0": "Entwicklung von E-Commerce-Telegram-Bots fur den Verkauf von Dienstleistungen und digitalen Produkten mit Telegram Bot API und Zahlungen, wodurch die Vertriebsautomatisierung fur KMU verbessert wurde.",
-              "1": "Konzeption und Deployment kompletter Online-Verkaufslosungen, einschliesslich Zahlungsverwaltung, Abonnements und Kundensupport, von der Idee bis zur Bereitstellung.",
-              "2": "Umsetzung conversion-orientierter Websites fur den Verkauf von Musiklizenzen und Zusatzleistungen wie Late Checkout oder haustierfreundliche Optionen, wodurch Angebot und Nutzererlebnis klarer wurden.",
-              "3": "Wartung und technischer Support nach der Auslieferung, um die Stabilitat der Produktionslosungen sicherzustellen."
-            }
-          },
-          "1": {
-            "position": "E-Commerce",
-            "tasks": {
-              "0": "Verkauf von Abonnements fur Online-Dienste uber einen E-Commerce-Telegram-Bot, mit vollstandigem Projektmanagement, Entwicklung, Deployment und Kundensupport."
+              "0": "Immersive Websites für KMU erstellt: 3D-Szenen (Three.js), Parallax, Scroll-Animationen und Mikrointeraktionen, vom Design bis zur Veröffentlichung.",
+              "1": "Full-Stack-Webanwendungen entwickelt (React/Next.js + Laravel): E-Commerce, Buchungen, Abonnements und Kundenbereiche mit Zahlungsintegration (Stripe, Payoneer).",
+              "2": "KI-gestützt 3D-Assets und Grafiken erstellt (Claude Code) und in Three.js-Szenen integriert.",
+              "3": "Projekte gemeinsam mit Kunden von Anfang bis Ende betreut: Planung, Design, Entwicklung, Deployment (Docker, Nginx) und Wartung.",
+              "4": "Automatisierungen und Telegram-Bots mit Anbindung an externe Dienste und Zahlungen entwickelt."
             }
           }
         }
       },
       "2": {
-        "duration": "April 2023 - August 2023",
+        "duration": "April 2023 – August 2023",
         "jobs": {
           "0": {
-            "position": "Ubersetzer",
+            "position": "Übersetzer (Englisch → Russisch) — Unbabel",
             "tasks": {
-              "0": "Ubersetzung vom Englischen ins Russische auf der Plattform Unbabel."
+              "0": "Kundeninhalte auf der Plattform Unbabel vom Englischen ins Russische übersetzt und lokalisiert."
             }
           }
         }
