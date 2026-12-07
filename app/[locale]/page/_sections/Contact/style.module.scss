@@ -6,7 +6,9 @@
 }
 
 .elevator {
-    @apply h-[inherit] place-items-center 
+    @apply h-[inherit]
+        flex
+        place-items-center 
         place-content-center;
 }
 
@@ -28,7 +30,8 @@
         items-center gap-5
         justify-center
         px-15 py-8 bg-white/20
-        backdrop-blur-3xl;
+        backdrop-blur-3xl
+        w-fit;
 }
 
 .title {
