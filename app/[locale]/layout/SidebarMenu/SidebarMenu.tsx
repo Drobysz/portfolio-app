@@ -12,8 +12,8 @@ export const SidebarMenu = ()=> {
     const { isMenuOpened, setMenuOpened } = useContext(AppContext);
     const t = useTranslations("Layout");
     const tabsList = [
-        { href: '/', label: t('nav.0') },
-        { href: '/services', label: t('nav.services') },
+        { href: '/', label: t('nav.services') },
+        { href: '/history', label: t('nav.0') },
         { href: '/projects', label: t('nav.1') },
         { href: '/resume', label: t('nav.2') },
     ];

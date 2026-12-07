@@ -23,8 +23,7 @@ export const CV = ()=> {
                         s.contact_data_section,
                         s.no_scrollbar
                     )}
-                    data-lenis-prevent
-                    
+                    // data-lenis-prevent
                 >
                     <CardSpotlight className="flex flex-col gap-12 justify-between">
                         <AboutMe />

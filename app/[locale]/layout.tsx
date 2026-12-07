@@ -74,21 +74,19 @@ export default async function RootLayout({
     <html lang={locale}>
       <body className='bg-[#0a0a0a]'>
         <NextIntlClientProvider>
-          <SmoothScrollContextProvider>
-            <AppContextProvider>
-              <SidebarMenu />
-              <NotificationBar />
-              <MouseGuide />
-              <div className={styles.wrapper}>
-                  <LangBar />
-                  <Header className={styles.header}/>
-                  <main className={styles.main}> 
-                    {children}
-                  </main>
-                  <Footer className={styles.footer}/>
-              </div>
-            </AppContextProvider>
-          </SmoothScrollContextProvider>
+          <AppContextProvider>
+            <SidebarMenu />
+            <NotificationBar />
+            <MouseGuide />
+            <div className={styles.wrapper}>
+                <LangBar />
+                <Header className={styles.header}/>
+                <main className={styles.main}> 
+                  {children}
+                </main>
+                <Footer className={styles.footer}/>
+            </div>
+          </AppContextProvider>
         </NextIntlClientProvider>
       </body>
     </html>
